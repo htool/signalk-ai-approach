@@ -2,7 +2,7 @@
 
 Index of RFCs that are **not** decided yet. The GitHub issue is the text. This page is a pointer list: one row, no copy of the design.
 
-Settled outcomes live in [Decisions](decisions.md). That file is the ADR log. When an RFC is accepted or rejected, write the outcome there and delete the row here.
+Settled outcomes live in [Decisions](./decisions.md). That file is the ADR log. When an RFC is accepted or rejected, write the outcome there, add the [rule](./rules.md), and delete the row here.
 
 Plugin ADRs (`docs/adr/` inside a plugin) are a third thing. They record a choice inside one codebase. A contract other plugins will share is an RFC, even when the issue is filed on a plugin repo.
 
@@ -18,11 +18,11 @@ gh search issues --owner SignalK "RFC in:title" --state open
 
 Older specification RFCs also carry the `RFC` label. A title that only cites some other standard (for example “RFC 6901”) is not a Signal K RFC. Skip it.
 
-This list lags unless someone updates it. If the search hits an issue that is not listed here and is not already in [Decisions](decisions.md), add a row in the same change. Do that before writing code against it.
+This list lags unless someone updates it. If the search hits an issue that is not listed here and is not already in [Decisions](./decisions.md), add a row in the same change. Do that before writing code against it.
 
 ## Already decided, issue still open
 
-Do not add these back. GitHub still shows them open. The ADR is in [Decisions](decisions.md).
+Do not add these back. GitHub still shows them open. The ADR is in [Decisions](./decisions.md).
 
 | Issue | ADR |
 |---|---|
@@ -38,7 +38,7 @@ Do not add these back. GitHub still shows them open. The ADR is in [Decisions](d
 | 2016-11 | [specification#294](https://github.com/SignalK/specification/issues/294) RFC 0005: streaming over a range of transports (draft) |
 | 2016-11 | [specification#297](https://github.com/SignalK/specification/issues/297) RFC 0006: device data model |
 | 2016-12 | [specification#305](https://github.com/SignalK/specification/issues/305) RFC 0007: no-server Signal K (experimental) |
-| 2017-02 | [specification#331](https://github.com/SignalK/specification/issues/331) RFC 0008: alternator placement. `electrical.alternators` is already decided ([Decisions](decisions.md)). The link to `propulsion` is not. |
+| 2017-02 | [specification#331](https://github.com/SignalK/specification/issues/331) RFC 0008: alternator placement. `electrical.alternators` is already decided ([Decisions](./decisions.md)). The link to `propulsion` is not. |
 | 2018-02 | [specification#441](https://github.com/SignalK/specification/issues/441) RFC 0009: digital switching |
 | 2018-03 | [specification#452](https://github.com/SignalK/specification/issues/452) RFC 0011: target values |
 | 2026-02 | [specification#673](https://github.com/SignalK/specification/issues/673) RFC: DSC notification paths |
@@ -65,4 +65,4 @@ Do not add these back. GitHub still shows them open. The ADR is in [Decisions](d
 | 2026-03 | [n2k-signalk#312](https://github.com/SignalK/n2k-signalk/issues/312) RFC: map PGN 129285 route data to Course API paths |
 | 2026-10 | [sailsconfiguration#13](https://github.com/SignalK/sailsconfiguration/issues/13) RFC: sail limits, polars per sail plan and sea state |
 
-Do not implement a row as if it were the spec. A local workaround stays in the plugin’s known-gaps until the issue is decided ([Server vs plugin](server-boundary.md)).
+Do not implement a row as if it were the spec. A local workaround stays in the plugin’s known-gaps until the issue is decided ([Server vs plugin](./server-boundary.md)).
