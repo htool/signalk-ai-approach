@@ -1,10 +1,12 @@
 # Workflow
 
+For AI-assisted development, work inside the current scope is done and submitted with the questions answered. On the server core, that submission is a pull request. A plugin lives in its own repository, and there is no pull request into the core. Work outside that scope starts with a conversation about direction, before any code. The steps below are the in-scope path.
+
 ## How the documents are read
 
 ```
-this repo                              the plugin
----------                              ----------
+this repo                              the repo (core or plugin)
+---------                              -----------------------
 
 README
   |
@@ -18,7 +20,7 @@ rules.md                               what to write
 AGENTS.md
   |
   +-- architecture.md
-  +-- docs/adr/                        this plugin only
+  +-- docs/adr/                        this repo only
   +-- features.md                      this slice
   +-- known-gaps.md
   |
@@ -37,7 +39,7 @@ shared path or API
 
 ## 1. Ensure the AI approach is current
 
-Before a plugin task, retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Clone or `git pull`, or read it on GitHub — either is fine. Do not use a previous chat’s copy. Do not copy these pages into the plugin tree.
+Before a task, retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Clone or `git pull`, or read it on GitHub — either is fine. Do not use a previous chat’s copy. Do not copy these pages into the plugin tree.
 
 ## 2. Sync the fork first
 

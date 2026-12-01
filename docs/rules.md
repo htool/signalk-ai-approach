@@ -1,6 +1,6 @@
 # Rules
 
-What a plugin writes, and what it leaves alone. Each rule states what was decided, what to do, and what not to do. The heading links to the ADR in [Decisions](./decisions.md).
+What the server core and a plugin write, and what they leave alone. Each rule states what was decided, what to do, and what not to do. The heading links to the ADR in [Decisions](./decisions.md).
 
 Read this before writing a path, a delta, or a PUT. An open row in [RFCs](./rfcs.md) is not a rule.
 

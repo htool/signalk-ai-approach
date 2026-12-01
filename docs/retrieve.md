@@ -1,6 +1,6 @@
 # Retrieve, don’t dump
 
-Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals.
+Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals. When the task is the server core, that repo is the unit of work. Load the part the change needs. The server is being reduced to its bare minimum, and a plugin can be large.
 
 **First:** retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`** (clone, `git pull`, or read on GitHub). A link in `AGENTS.md` is not a fetch. Do not use a previous chat’s copy.
 

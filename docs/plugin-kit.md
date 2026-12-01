@@ -1,5 +1,7 @@
 # Plugin kit
 
+This kit is for a plugin. A core repo uses the same scope and README habit.
+
 Start from [templates/AGENTS.md](../templates/AGENTS.md): copy it to the plugin root as `AGENTS.md`. Then add the rest of this kit. Keep files short. They are for the next agent, not a blog.
 
 | File | Role |

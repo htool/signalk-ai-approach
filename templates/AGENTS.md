@@ -1,8 +1,25 @@
 # Agents
 
-This plugin: <!-- one sentence: job, and what it does not do. -->
+This repo (server core or plugin): <!-- one sentence: job, and what it does not do. -->
 
-Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach), including the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md) and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
+Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach), including the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md) and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
+
+## Before you create anything
+
+Do this before scaffolding a new plugin, and before adding functionality this repo does not already have. Do not create files, routes, or paths until the human answers.
+
+Agentic workflows make it very easy to build a plugin and ship it from its own repository. There is no pull request into the core. That same speed makes a new plugin easier than improving an existing one, and the result is plugin sprawl. A person who is not a developer then has to choose among them. Prefer a smaller set of plugins that work and are maintained.
+
+1. Search for plugins that already do this job. An anchor alert means look for existing anchor-alert plugins, in the App Store and on GitHub.
+2. Ask the human what they want this to do, specifically enough to compare with those plugins.
+3. Report the overlap. If an existing plugin covers the job, review and improve that plugin. A new plugin, in its own repository, needs a clear reason. Say how much is already done.
+4. Wait. Do not scaffold until the human chooses.
+
+## README
+
+Whenever you create or update `README.md`, check that it has both sections: what this repo is intended to do, and what it is not intended to do. This applies to a plugin and to a core subsystem. This is a hard gate. It is not complete, and not ready to publish, until both are answered. If either is missing or unclear, ask the human and fill it before you finish. Do not invent the answers.
+
+On every interaction, including a code review or a code change, check that those two sections still match the code. If the code has drifted — an agent change or a human change — say so. Do not accept the drift quietly. Tell the human they are overstepping or broadening the scope, that the README may need an update, and that this may enter the scope of an existing plugin or a core subsystem. Raise it as something to address.
 
 ## Fill this file
 
@@ -31,7 +48,7 @@ Keep this file an index. Detail lives in `docs/` and skills, loaded on demand.
 
 | Repo | Role |
 | --- | --- |
-| This plugin | <!-- what this repo owns --> |
+| This repo | <!-- what this repo owns --> |
 | <!-- neighbour --> | <!-- what it owns instead --> |
 
 If a slice cannot be done from these files, fix the docs. Do not grow the prompt.
