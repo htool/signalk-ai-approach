@@ -6,10 +6,12 @@ For AI-assisted development, including AI-generated code, answer the questions b
 
 ## Scope
 
-Does this stay inside the current scope?
+How far does this stay inside the current scope? Say if it conflicts with the existing data model or reference model.
 
-If it does not, stop. The conversation about direction happens before this work. Do not use this pull request to start that conversation.
+If it leaves the current scope, this pull request is not the place to start that conversation. That is raised before the work is done.
 
 ## Strategy
 
-Does this help the strategy, or does it deviate from it?
+Which strategic goals does this help?
+
+If it does not help a strategic goal, say so.

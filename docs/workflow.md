@@ -1,6 +1,6 @@
 # Workflow
 
-For AI-assisted development, work inside the current scope is done and submitted with the questions answered. On the server core, that submission is a pull request. A plugin lives in its own repository, and there is no pull request into the core. Work outside that scope starts with a conversation about direction, before any code. The steps below are the in-scope path.
+For AI-assisted development, follow the [ways of working](ways-of-working.md). Start from what the human wants, and why. If the change conflicts with the existing data model or reference model, say so before doing the work. When the change is pushed, the submission answers why it is needed, which strategic goals it helps, and how far it stays inside scope. Help write those answers so they are there when it lands. On the server core, that submission is a pull request. A plugin lives in its own repository, and there is no pull request into the core. The steps below are the in-scope path.
 
 ## How the documents are read
 

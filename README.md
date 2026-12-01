@@ -1,20 +1,40 @@
 # Signal K AI approach
 
-AI-assisted development makes it very easy to build something and ship it. On the server core, that arrives as a pull request, and maintainers face a flood of low-effort PRs, aligned or not. The volume itself is the problem. Alignment helps them tell the work apart and move it forward. On the plugin side there is no pull request. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. Anchor alarms alone have several plugins for someone at anchor. The e-ink dashboards are the same idea copied four times. Chart plotters offer half a dozen choices.
-
-Work that stays inside the current scope can be done and submitted once the questions are answered. Work outside that scope starts with a conversation about direction. That conversation happens first, before any code.
-
-Clear strategic goals make in-direction and out-of-direction work easier to tell apart, and easier for maintainers to triage. Clarifying the sub-goals makes progress on them easier. Ease of use is one of those goals. A more consistent UI sits next to it.
-
-A person who is not a developer has to choose among those plugins. Many overlapping options do not help that choice. Look for the plugin that already does the job, and review or improve that one, so the set stays smaller, working, and maintained.
-
 This is a **standalone public repo** (docs only). It is not a plugin and not a fork of `signalk-server`. Point a plugin’s `AGENTS.md` here; do not copy these pages into every plugin tree.
 
-**If you are an agent:** first ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). Then this README, [engineering principles](docs/principles.md), [rules](docs/rules.md), then the plugin’s own `AGENTS.md`. The read order is the diagram in [Workflow](docs/workflow.md). Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+**If you are an agent:** first ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). This README explains the idea for people. Follow the [ways of working](docs/ways-of-working.md). Then [engineering principles](docs/principles.md), [rules](docs/rules.md), then the plugin’s own `AGENTS.md`. The read order is the diagram in [Workflow](docs/workflow.md). Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
 
-## Why
+## The problem
 
-The team is working to reduce the Signal K server to its bare minimum. A plugin can be large. Freeboard is a full chart viewer. Agents that start from the wrong repo invent APIs. Agents that skip tests and CI ship regressions. This approach keeps the repo in front of you as the unit of work, the server core or one plugin, and matches how Signal K already reviews and tests code. How that already runs on GitHub: [CI](docs/ci.md).
+### Core
+
+AI-assisted development makes it very easy to build something and ship it. On the server core, that arrives as a pull request, and maintainers face a flood of low-effort PRs, aligned or not. The volume itself is the problem. That volume does not help the strategic goal: make Signal K easier to use for a larger audience.
+
+### Plugins
+
+On the plugin side there is no pull request. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. Anchor alarms alone have several plugins for someone at anchor. The e-ink dashboards are the same idea copied four times. Chart plotters offer half a dozen choices.
+
+Plugin sprawl does not help the strategic goal: make Signal K easier to use for a larger audience. A person who is not a developer has to choose among those plugins. Many overlapping options do not help that choice.
+
+## The approach
+
+This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea. The instructions an agent follows are in the [ways of working](docs/ways-of-working.md).
+
+### Core
+
+On the server core, a change arrives as a pull request. We want a few answers to be part of that pull request when it is pushed: why the change is needed, which strategic goals it helps, and how far it stays inside the current scope. The agent knows those answers belong there, and helps write them. When the pull request lands, the information is already in it. Maintainers spend less time asking those questions in comments, and they can see which work helps the strategic goals and which does not.
+
+The work starts from what is wanted, and why. From there the agent guides the developer. If the change conflicts with the existing data model or reference model, the agent says so before the work is done.
+
+We want the strategic goals written clearly enough that work in that direction and work outside it are easier to tell apart, and easier for maintainers to triage. Clarifying the sub-goals makes progress on them easier. Ease of use is one of those goals. A more consistent UI sits next to it.
+
+### Plugins
+
+A plugin lives in its own repository. There is no pull request into the core. We want the same answers to be part of the change when it is pushed: why it is needed, which strategic goals it helps, and how far it stays inside scope. The agent helps write them, so the information is there when the change lands. Where a plugin already does the job, we want that one reviewed and improved, so the set stays smaller, working, and maintained.
+
+The work starts from what is wanted, and why. If the change conflicts with the existing data model or reference model, the agent says so before the work is done.
+
+Ease of use is a strategic goal. A more consistent UI sits next to it.
 
 ## Contents
 

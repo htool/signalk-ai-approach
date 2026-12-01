@@ -2,7 +2,7 @@
 
 This repo (server core or plugin): <!-- one sentence: job, and what it does not do. -->
 
-Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach), including the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md) and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
+Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach). The README explains the idea for people. Follow the [ways of working](https://github.com/htool/signalk-ai-approach/blob/main/docs/ways-of-working.md), the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md), and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
 
 ## Before you create anything
 

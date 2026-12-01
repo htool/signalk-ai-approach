@@ -4,24 +4,22 @@ Draft for discussion with Teppo. Not final. An agent and a human should be able 
 
 Vibe coding and copilot-style contribution make it very easy to build something and ship it. On the server core, that arrives as a pull request, and the volume itself is the problem: a flood of low-effort PRs reaches the maintainers, aligned or not. Alignment helps, and the strategic goals make in-direction and out-of-direction work easier to triage. On the plugin side there is no pull request. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. A person who is not a developer then has to choose among them. Steer that work toward reviewing and improving an existing plugin, so the set stays smaller, working, and maintained.
 
-Work inside the current scope is submitted with the questions answered. Work outside that scope starts with a conversation about direction, before any code.
+Start from what the human wants, and why, and guide the work from there. If a change conflicts with the existing data model or reference model, say so before doing the work. When the change is pushed, the submission includes why it is needed, which strategic goals it helps, and how far it stays inside scope. Help write those answers so they are there when it lands. Maintainers then have the information, spend less time asking in comments, and can see which work helps the strategic goals and which does not.
 
 Each section says what it is for, then the practice.
 
 ## A normal change
 
-Work that stays inside the current scope can be done and submitted. The questions are answered, so a maintainer can triage it without a new debate about direction.
+Start from what the human wants, and why. Guide the developer from there. If the change conflicts with the existing data model or reference model, say so before doing the work. That direction conversation is the deviation process at the end of this page.
 
-On the server core, clone the repo, make the change, and open a pull request. The body uses [the pull request template](../.github/pull_request_template.md). It asks:
+On the server core, clone the repo, make the change, and open a pull request. The answers are part of the pull request when it is pushed. Help write them. The body uses [the pull request template](../.github/pull_request_template.md). It asks:
 
-- Why this change.
+- Why this change is needed.
 - What it is solving.
-- Whether this stays inside the current scope.
-- Whether it helps the strategy, or deviates from it.
+- How far this stays inside the current scope, and whether it conflicts with the existing data model or reference model.
+- Which strategic goals it helps.
 
-On a plugin, there is no pull request into the core. The plugin lives in its own repository. The same questions apply before the work ships. If an existing plugin already covers the job, review and improve that one.
-
-If the work leaves the current scope, do not do it yet. The conversation about direction comes first. That is the deviation process at the end of this page.
+On a plugin, there is no pull request into the core. The plugin lives in its own repository. The same answers are part of the change when it is pushed. If an existing plugin already covers the job, review and improve that one.
 
 ## Capturing scope
 
