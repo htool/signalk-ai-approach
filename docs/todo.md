@@ -12,7 +12,7 @@ Land these in SignalK with a real pull request, before discussing how AI should 
 
 - [ ] The ways of working. []
 - [ ] The ownership map. []
-- [ ] The doc map. []
+- [ ] Where writing lives (contributor-facing). []
 - [ ] The other core files. []
 
 ## Strategy
@@ -63,24 +63,22 @@ Record ownership as repos and CODEOWNERS, not people’s names in the docs. Cont
 - [ ] Fill Discord channel for direction / contributor questions in [ways of working](./ways-of-working.md#where-to-raise-a-question). **`[VERIFY — fill in]`** []
 - [ ] Fill Discord channel for RFC announce in [server vs plugin](./server-boundary.md). **`[VERIFY — fill in]`** []
 
-### Doc map
+### Where writing lives (ways of working — contributors)
 
-- [ ] This repo is the source of truth. [Hans]
-- [ ] GitHub holds RFCs, pull requests, and decisions. [Hans]
-- [ ] Discord is conversation only. [Hans]
+- [ ] Documented for developers/AI: strategy / this practice / GitHub / Discord. [Hans]
 - [x] The Google Doc is a working copy, round-tripped into [docs/strategy.md](./strategy.md). [Hans]
-- [ ] Define format parity between the Google Doc and the repo markdown. []
 
-### Open-ends triage
+### Open ends on a change (ways of working — contributors)
 
-- [ ] Ignore an open end unless it is blocking. []
-- [ ] When it is blocking, revive the RFC or open an issue sized to the question. []
-- [ ] When a question is answered, write the answer in the page that owns it. []
+- [ ] Ignore an open end unless it blocks this change. []
+- [ ] When it blocks, open or revive a GitHub issue or RFC on the owning repo. []
+- [ ] When answered, write it where the topic lives — not only in chat. []
 
-### Strategy refresh
+### Strategy maintenance (lives in [strategy](./strategy.md), not ways of working)
 
 - [ ] Refresh the strategy twice a year. []
 - [ ] Keep that cadence adjustable. []
+- [ ] Define format parity between the Google Doc and the repo markdown. []
 
 ## Labeling
 

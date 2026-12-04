@@ -2,11 +2,11 @@
 
 Purpose: strategic direction for the people who build Signal K.
 
-**In scope:** Mission and story; what we stand for; how we decide; the five strategic goals; choices we favour; contribution questions; the road ahead. Written for humans.
+**In scope:** Mission and story; what we stand for; how we decide; the five strategic goals; choices we favour; contribution questions; the road ahead; how this narrative is maintained. Written for humans. Practice for core and plugin work is in [ways of working](./ways-of-working.md).
 
 Status: Draft v0.2 · November 2026. Builds on: Signal K — Mission, Vision & Strategy (draft, METS 2026 follow-up). Companion: Signal K for boaters.
 
-Working copy: [Google Doc](https://docs.google.com/document/d/1WAfQwcqM_rFgg0rZVYggE5QSKCWpRXgHA63kWelCy-g/edit). This page is the repo copy.
+Working copy: [Google Doc](https://docs.google.com/document/d/1WAfQwcqM_rFgg0rZVYggE5QSKCWpRXgHA63kWelCy-g/edit). This page is the repo copy. Once landed, this markdown is the source of truth; the Google Doc is the working copy for edits, round-tripped back here.
 
 ## How to read this
 
@@ -254,5 +254,9 @@ The roadmap turns the five goals into concrete work. It will change as we learn;
 | Every kind of boater | Universal container-based installer; persona and use-case plugin packs; self-configuring plugins; improved App Store discovery |
 | Developer community | Examples and templates; AI skills and contributor guidance; device integration guide; README standards; opt-in telemetry for server and plugins in use |
 | Boater community | Shared setups and inspiration; peer support; telemetry-informed packs |
+
+## Maintaining this strategy
+
+Refresh this narrative twice a year. Keep that cadence adjustable. Round-trip edits from the Google Doc working copy into this page; do not leave the working copy as a second source of truth.
 
 Signal K: I wish to communicate with you.

@@ -1,8 +1,10 @@
 # Ways of working
 
-Purpose: practice for people and AI agents working on Signal K together.
+Purpose: practice for developers and AI agents working on the server core and on plugins.
 
-**In scope:** Where to raise a question; a normal change; capturing scope; scope ownership; doc map; open-ends triage; strategy refresh cadence; plugin scope change; core deviation process.
+**In scope:** Where to raise a question; a normal change; capturing scope; scope ownership; where writing lives when you contribute; blocking open ends on a change; plugin scope change; core deviation process.
+
+**Not this page:** Maintaining or refreshing the strategy narrative — that lives in [strategy](./strategy.md).
 
 Draft. Not final. An agent and a human should be able to follow the same page. Nothing here is decided until maintainers confirm it.
 
@@ -54,27 +56,22 @@ Record ownership as repositories and CODEOWNERS, not as personal names in these 
 - Each other subsystem: **`[VERIFY — fill in: repo + CODEOWNERS or issue tracker]`**.
 - Align GitHub CODEOWNERS with that map once the map is filled.
 
-## Doc map
+## Where writing lives
 
-Each system has a scope: what it covers, and what it does not cover. Without that, one place gets used for work that belongs in another. A chat or a working copy is easy to mistake for the decision.
+When you contribute, do not treat chat as the record.
 
-- This repo covers the source of truth for the AI approach and the landed strategy. It does not cover the live conversation.
-- The [strategy](./strategy.md) covers direction for humans. This page, rules, and templates cover clear instructions for people and agents.
-- GitHub covers RFCs, pull requests, decisions, and goal labels on pull requests. It does not cover conversation, and it does not replace this repo as the source of truth.
-- Discord covers conversation only when the docs are not enough (channel: see [Where to raise a question](#where-to-raise-a-question)). It does not cover the source of truth, RFCs, or decisions.
-- The Google Doc covers a working copy of the strategy narrative, round-tripped into [strategy.md](./strategy.md). It does not cover the source of truth once the page has landed.
+- Direction for humans: [strategy](./strategy.md).
+- Practice for core and plugins: this page, [rules](./rules.md), and the templates.
+- RFCs, pull requests, decisions, and `goal:*` labels: GitHub.
+- Short conversation when the docs are not enough: Discord (see [Where to raise a question](#where-to-raise-a-question)). Not the place for the durable decision.
 
-## Open-ends triage
+## Open ends on a change
 
-An unanswered question is not work by itself. Chasing every open end keeps old threads alive and hides the few that actually block.
+An unanswered question is not work by itself. Do not chase every open end while building a feature.
 
-- Ignore an open end unless it is blocking.
-- When it is blocking, revive the RFC or open an issue sized to the question.
-- When a question is answered, write the answer in the page that owns it.
-
-## Strategy refresh
-
-Refresh the [strategy](./strategy.md) twice a year. Keep that cadence adjustable.
+- Ignore an open end unless it blocks this change.
+- When it blocks, open or revive a GitHub issue or RFC sized to that question on the owning repo.
+- When it is answered, write the answer where that topic lives (README scope, plugin ADR, or a settled decision/rule) — not only in the chat thread.
 
 ## Plugin scope change
 

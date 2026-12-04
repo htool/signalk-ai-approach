@@ -19,7 +19,7 @@ On the plugin side there is no pull request into the core. A plugin lives in its
 This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea.
 
 - **Direction** (for humans): [strategy](docs/strategy.md) — five goals, what we stand for, contribution questions.
-- **Practice** (for people and agents): [ways of working](docs/ways-of-working.md) — normal change, where to raise a question, plugin scope change, core deviation.
+- **Practice** (for developers and agents on core and plugins): [ways of working](docs/ways-of-working.md) — normal change, where to raise a question, plugin scope change, core deviation.
 - **This repository** is [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction) work: clear instructions so developers and AI agents build in the same direction.
 
 ### Core
@@ -33,7 +33,7 @@ A plugin lives in its own repository. There is no pull request into the core. We
 ## Contents
 
 1. [Strategy](docs/strategy.md) — where Signal K is going; five goals; what we stand for
-2. [Ways of working](docs/ways-of-working.md) — practice for a normal change, plugin scope change, and core deviation
+2. [Ways of working](docs/ways-of-working.md) — developer/AI practice for core and plugins (not strategy maintenance)
 3. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
 4. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
 5. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
