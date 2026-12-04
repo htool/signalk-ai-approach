@@ -2,9 +2,21 @@
 
 Purpose: what to do when a plugin hits a missing server contract or a shared API hole.
 
-**In scope:** The plugin side of the boundary; when to ask before coding a workaround; shared contracts that need an RFC; Discord/GitHub announce drafts; narrow overlap retrieval.
+**In scope:** Aimed core responsibilities; the plugin side of the boundary; when to ask before coding a workaround; shared contracts that need an RFC; Discord/GitHub announce drafts; narrow overlap retrieval.
 
-What the core is for, and the v1 / v2 split, are defined in the [strategy](./strategy.md#the-core-and-the-plugins) (including [v1 and v2](./strategy.md#v1-and-v2)). New functionality starts in a plugin. Things earn their way into the core by use.
+## Aimed core responsibilities
+
+From the [strategy](./strategy.md#the-core-and-the-plugins). The core is a focused contract, not a feature list. Its aimed responsibilities are:
+
+- Connection management: getting data in and out over the supported protocols and transports.
+- Data model management: the shared state, sources and priorities, metadata and staleness.
+- APIs: the contracts that apps and plugins build on.
+- Plugin and Web application management: App store, installing and uninstalling, configuration management.
+- Authentication, authorisation and access management.
+
+There is no simple checklist for what else belongs in the core. The default answer is: not the core. New functionality starts in a plugin. If it proves itself and makes sense as shared infrastructure, it, or parts of it such as new resource types, can be brought into the server later. Things earn their way into the core by use; they are not designed into it up front.
+
+For v1 vs v2 (instrument deltas vs operation APIs), see [v1 and v2](./strategy.md#v1-and-v2).
 
 Do not load `signalk-server` source “for orientation.” If a **client contract is undefined** (no path, no plugin API, no documented behaviour), do not invent a private workaround and treat it as the design. Wrapping that hole in a plugin facade is [hiding friction](./principles.md).
 
