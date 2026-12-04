@@ -10,7 +10,7 @@ Where this sits next to the other documents is the diagram in [Workflow](./workf
 |---|---|---|
 | 1. Index | `AGENTS.md` | What to read first. Link this approach. No server `src/`. |
 | 2. Map | `docs/architecture.md` | Config → subscribe → Signal K paths → outputs |
-| 3. Contract | README scope card | Job, in, out, not. v1 paths unless a real v2 API exists |
+| 3. Contract | README scope card | Job, in, out, not. v1 deltas for instrument data; v2 API when the operation is covered |
 | 4. Decisions | `docs/adr/*` | Locked choices (units, encodings, option gating) |
 | 5. Gaps | `docs/known-gaps.md` | Bugs and out of scope. Do not “fix” these in the current slice |
 | 6. Skills | `skills/*/SKILL.md` | How to change this domain without breaking clients |
@@ -19,4 +19,4 @@ If the agent cannot implement a slice from those files, **fix the docs** — do 
 
 If the slice needs a **server** behaviour that is not a documented path or `app.*` method, follow [Server vs plugin](./server-boundary.md). Ask the human; do not dump `signalk-server`. Do not crawl the plugin registry by keyword.
 
-v1 Signal K is the data model. Plugins write deltas (`app.handleMessage`). They do not emit NMEA unless they are a converter (e.g. `signalk-to-nmea2000`) or they emulate a bus address (`simpleCan`). HEX PGN is last resort when fields are unknown.
+v1 Signal K is the data model for instrument data. Plugins write deltas (`app.handleMessage`). API v1 stays; there are no plans to deprecate it. If a plugin performs an operation that a v2 API covers, use that API instead of writing those paths directly. Plugins do not emit NMEA unless they are a converter (e.g. `signalk-to-nmea2000`) or they emulate a bus address (`simpleCan`). HEX PGN is last resort when fields are unknown.

@@ -2,7 +2,7 @@
 
 This repo (server core or plugin): <!-- one sentence: job, and what it does not do. -->
 
-Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach). The README explains the idea for people. Follow the [ways of working](https://github.com/htool/signalk-ai-approach/blob/main/docs/ways-of-working.md), the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md), and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
+Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach). The README explains the idea for people. Direction is in the [strategy](https://github.com/htool/signalk-ai-approach/blob/main/docs/strategy.md). Follow the [ways of working](https://github.com/htool/signalk-ai-approach/blob/main/docs/ways-of-working.md), the [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md), and the [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md). **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md).
 
 ## Before you create anything
 
@@ -10,10 +10,18 @@ Do this before scaffolding a new plugin, and before adding functionality this re
 
 Agentic workflows make it very easy to build a plugin and ship it from its own repository. There is no pull request into the core. That same speed makes a new plugin easier than improving an existing one, and the result is plugin sprawl. A person who is not a developer then has to choose among them. Prefer a smaller set of plugins that work and are maintained.
 
+Work through the contribution questions in the [strategy](https://github.com/htool/signalk-ai-approach/blob/main/docs/strategy.md#what-this-means-for-your-next-contribution). Answer from the docs first. If the docs still leave a question open, guide the human to raise it in the Discord channel that ambassadors monitor.
+
 1. Search for plugins that already do this job. An anchor alert means look for existing anchor-alert plugins, in the App Store and on GitHub.
 2. Ask the human what they want this to do, specifically enough to compare with those plugins.
 3. Report the overlap. If an existing plugin covers the job, review and improve that plugin. A new plugin, in its own repository, needs a clear reason. Say how much is already done.
-4. Wait. Do not scaffold until the human chooses.
+4. Prefer starting in a plugin when in doubt. Use well-known paths and SI units. Use a v2 API for operations it covers; do not write those paths directly.
+5. If a new path is needed, propose one that generalises beyond this boat and this device.
+6. Request only the access needed. Handle missing and stale data. Do not expose the boat to the network without the boater’s explicit choice.
+7. The README must say what it does, who it is for, and how to configure it. If the author will not maintain it, say so.
+8. Wait. Do not scaffold until the human chooses.
+
+When a pull request is opened against a repo that uses this approach, fill the strategy answers and apply the matching `goal:*` labels (`goal:stable-core`, `goal:trust`, `goal:every-boater`, `goal:developer-community`, `goal:boater-community`).
 
 ## README
 

@@ -2,6 +2,8 @@
 
 This page is the plugin side of the boundary. A core change is already in the server repo.
 
+The [strategy](./strategy.md#the-core-and-the-plugins) states what the core is for: connection management, data model management, APIs, plugin and webapp management, and authentication and access. The core is a focused contract, not a feature list. New functionality starts in a plugin. Things earn their way into the core by use. API v1 stays; there are no plans to deprecate it. Plain v1 deltas carry instrument data. v2 APIs cover operations with clear path ownership. If a plugin performs an operation that a v2 API covers, use the API instead of writing those paths directly.
+
 Do not load `signalk-server` source “for orientation.” If a **client contract is undefined** (no path, no plugin API, no documented behaviour), do not invent a private workaround and treat it as the design. Wrapping that hole in a plugin facade is [hiding friction](./principles.md).
 
 ## When the hole might belong in the server

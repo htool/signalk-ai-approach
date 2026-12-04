@@ -5,7 +5,7 @@ Follow [Signal K server contributing](https://github.com/SignalK/signalk-server/
 - Branch from latest parent `master`/`main`.
 - One logical change. Split unrelated topics.
 - **Never change version numbers** in the PR; maintainers publish.
-- Title and body: why and how, not a tour of the diff. No AI fluff. If default config meaning changes (e.g. 1 km → 1 NM), say so.
+- Title and body: why and how, not a tour of the diff. No AI fluff. If default config meaning changes (e.g. 1 km → 1 NM), say so. On repos that use this approach, fill [the pull request template](../.github/pull_request_template.md) and apply the matching `goal:*` labels so maintainers can filter.
 - Rebase onto parent; do not merge parent into the feature branch unless the project asks for merge commits.
 - `npm test` and CI green before “ready for human review.”
 

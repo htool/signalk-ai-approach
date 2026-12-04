@@ -8,46 +8,44 @@ This is a **standalone public repo** (docs only). It is not a plugin and not a f
 
 ### Core
 
-AI-assisted development makes it very easy to build something and ship it. On the server core, that arrives as a pull request, and maintainers face a flood of low-effort PRs, aligned or not. The volume itself is the problem. That volume does not help the strategic goal: make Signal K easier to use for a larger audience.
+AI-assisted development makes it very easy to build something and ship it. On the server core, that arrives as a pull request, and maintainers face a flood of low-effort PRs, aligned or not. The volume itself is the problem. Writing code is cheap; review, maintenance, coherence and trust are not. Well-meant work often solves the right problem in the wrong place. That does not help the [strategic goals](docs/strategy.md).
 
 ### Plugins
 
-On the plugin side there is no pull request. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. Anchor alarms alone have several plugins for someone at anchor. The e-ink dashboards are the same idea copied four times. Chart plotters offer half a dozen choices.
-
-Plugin sprawl does not help the strategic goal: make Signal K easier to use for a larger audience. A person who is not a developer has to choose among those plugins. Many overlapping options do not help that choice.
+On the plugin side there is no pull request into the core. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. Anchor alarms alone have several plugins for someone at anchor. The e-ink dashboards are the same idea copied four times. Chart plotters offer half a dozen choices. Some overlap; some quietly stop being maintained. A person who is not a developer has to choose among them, with little signal of quality. That does not help the [strategic goals](docs/strategy.md).
 
 ## The approach
 
-This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea. The instructions an agent follows are in the [ways of working](docs/ways-of-working.md).
+This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea. Direction is in the [strategy](docs/strategy.md). Clear instructions for developers and AI agents are in the [ways of working](docs/ways-of-working.md).
+
+This repository is Goal 4 work: a developer community that builds in the same direction.
 
 ### Core
 
-On the server core, a change arrives as a pull request. We want a few answers to be part of that pull request when it is pushed: why the change is needed, which strategic goals it helps, and how far it stays inside the current scope. The agent knows those answers belong there, and helps write them. When the pull request lands, the information is already in it. Maintainers spend less time asking those questions in comments, and they can see which work helps the strategic goals and which does not.
+On the server core, a change arrives as a pull request. We want a few answers to be part of that pull request when it is pushed: why the change is needed, which [strategic goals](docs/strategy.md) it helps, and how far it stays inside the current scope. The agent knows those answers belong there, and helps write them. The pull request also gets a GitHub label for each goal it helps, so maintainers can filter. When the pull request lands, the information is already in it.
 
-The work starts from what is wanted, and why. From there the agent guides the developer. If the change conflicts with the existing data model or reference model, the agent says so before the work is done.
-
-We want the strategic goals written clearly enough that work in that direction and work outside it are easier to tell apart, and easier for maintainers to triage. Clarifying the sub-goals makes progress on them easier. Ease of use is one of those goals. A more consistent UI sits next to it.
+The work starts from what is wanted, and why. From there the agent guides the developer. Read the docs in this approach first. If the change conflicts with the existing data model, well-known paths, or a v2 API, the agent says so before the work is done. If the docs still leave the question open, raise it in the Discord channel that ambassadors monitor.
 
 ### Plugins
 
-A plugin lives in its own repository. There is no pull request into the core. We want the same answers to be part of the change when it is pushed: why it is needed, which strategic goals it helps, and how far it stays inside scope. The agent helps write them, so the information is there when the change lands. Where a plugin already does the job, we want that one reviewed and improved, so the set stays smaller, working, and maintained.
+A plugin lives in its own repository. There is no pull request into the core. We want the same answers to be part of the change when it is pushed: why it is needed, which strategic goals it helps, and how far it stays inside scope. Where a plugin already does the job, we want that one reviewed and improved, so the set stays smaller, working, and maintained.
 
-The work starts from what is wanted, and why. If the change conflicts with the existing data model or reference model, the agent says so before the work is done.
-
-Ease of use is a strategic goal. A more consistent UI sits next to it.
+The work starts from what is wanted, and why. If the change conflicts with the existing data model, well-known paths, or a v2 API, the agent says so before the work is done. If the docs still leave the question open, raise it in the Discord channel that ambassadors monitor.
 
 ## Contents
 
-1. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
-2. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
-3. [Retrieve, don’t dump](docs/retrieve.md) — six layers for the repo in front of you
-4. [Plugin kit](docs/plugin-kit.md) — `AGENTS.md`, ADRs, features, gaps, skills
-5. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
-6. [CI](docs/ci.md) — GitHub Actions on every PR
-7. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
-8. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
-9. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
-10. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
+1. [Strategy](docs/strategy.md) — where Signal K is going; five goals; what we stand for
+2. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
+3. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
+4. [Retrieve, don’t dump](docs/retrieve.md) — six layers for the repo in front of you
+5. [Plugin kit](docs/plugin-kit.md) — `AGENTS.md`, ADRs, features, gaps, skills
+6. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
+7. [CI](docs/ci.md) — GitHub Actions on every PR
+8. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
+9. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
+10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
+11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
+12. [Ways of working](docs/ways-of-working.md) — practice for a normal change, scope, and deviation
 
 ## Quick start for a plugin
 
@@ -62,6 +60,8 @@ Outside the initial plan. These are proposals to track, not committed work.
 
 ### Plugin alignment tracking
 
+Supports [Goal 2](docs/strategy.md#goal-2--earn-trust) (visible quality) and [Goal 3](docs/strategy.md#goal-3--signal-k-for-every-kind-of-boater) (discovery).
+
 A plugin reports the server version it is compatible with and tested against. That number is updated at each release, so the catalog records a point in time when the plugin worked with that server.
 
 The same report says the plugin stays inside the scope boundaries the server core set at that version. It does not keep a duplicate of a resource or data set the core already provides, such as a sail inventory or polar files.
@@ -71,6 +71,8 @@ When the core changes — a resource moves from a plugin into the core, an API v
 That makes the choice easier for a person who is not a developer. An agent looking at overlapping plugins can see which one is the most recent and the most aligned, and extend that one instead of building another.
 
 ### Rollout sequence
+
+Supports [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction).
 
 Talk to the core maintainers about adopting this approach for the server core, so they start using it. Anyone working on the core, or opening a pull request against it, then picks it up.
 

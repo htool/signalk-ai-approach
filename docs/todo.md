@@ -15,6 +15,9 @@ Land these in SignalK with a real pull request, before discussing how AI should 
 
 ## Strategy
 
+- [ ] Keep [docs/strategy.md](./strategy.md) in step with the Google Doc working copy. [Hans]
+- [ ] Create the five `goal:*` labels on repos that adopt the PR template (`goal:stable-core`, `goal:trust`, `goal:every-boater`, `goal:developer-community`, `goal:boater-community`). []
+
 ### Sub-goals
 
 - [ ] Break each long-term strategy goal into short-term sub-goals. []
@@ -44,7 +47,7 @@ Later. Not a prerequisite for rolling out the AI approach. Part of the larger qu
 ### Ownership map
 
 - [ ] The plugin creator, the GitHub owner, is the de facto owner of that plugin. []
-- [ ] Record that Teppo heads the slim core: capture and present only. [Teppo]
+- [ ] Record that Teppo heads the focused core: connection management, data model management, APIs, plugin and webapp management, authentication and access. [Teppo]
 - [ ] Record that Kees owns NMEA 2000 and CANboat. [Kees]
 - [ ] Name an owner for each other subsystem. []
 - [ ] Align the GitHub configuration (CODEOWNERS and related settings) with that map. []
@@ -54,7 +57,7 @@ Later. Not a prerequisite for rolling out the AI approach. Part of the larger qu
 - [ ] This repo is the source of truth. [Hans]
 - [ ] GitHub holds RFCs, pull requests, and decisions. [Hans]
 - [ ] Discord is conversation only. [Hans]
-- [ ] The Google Doc is a working copy, round-tripped into markdown in this repo. []
+- [x] The Google Doc is a working copy, round-tripped into [docs/strategy.md](./strategy.md). [Hans]
 - [ ] Define format parity between the Google Doc and the repo markdown. []
 
 ### Open-ends triage
@@ -85,9 +88,12 @@ Category not settled. It may be ways of working, or it may be strategy.
 ## Server v2 APIs
 
 - [ ] Record the v2 APIs missing from `docs/decisions.md`: Course, Resources, Autopilot, Weather, History, Radar. Either as decisions, or as links to the existing v2 discussion. [Hans]
-- [ ] Raise the open questions in an existing RFC or a new issue: whether v1 will be deprecated, and whether path ownership is enforced. [Teppo]
+- [x] Record that API v1 stays; there are no plans to deprecate it. Plain v1 deltas carry instrument data. [Hans]
+- [ ] Confirm path ownership practice for v2 operations matches the strategy (use the v2 API; do not write those paths directly). [Teppo]
 
 ## App Store
+
+Supports Goal 2 (visible quality) and Goal 3 (every kind of boater).
 
 - [ ] Show how a plugin aligns with the strategy. []
 - [ ] Group plugins by use case and persona. []
