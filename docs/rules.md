@@ -38,13 +38,13 @@ When you add a section to [Decisions](./decisions.md), add the rule here in the 
 
 **Don't.** Averaging two sensors into one number. Dropping a source because another one already wrote the path. Overwriting another producer’s value.
 
-## [Subscription paths use `*`](./decisions.md#subscription-paths-use-)
+## [Subscription paths may use `*`](./decisions.md#subscription-paths-may-use-)
 
-**Decided.** A subscription path matches with `*`. The wildcard may sit in the middle (`propulsion/*/oilTemperature`) or at the end (`propulsion/port/*`).
+**Decided.** A subscription can use an exact path. It can also use `*`. The wildcard is allowed, not required. It may sit in the middle (`propulsion/*/oilTemperature`) or at the end (`propulsion/port/*`).
 
-**Do.** Use that wildcard in subscribe and unsubscribe paths.
+**Do.** Subscribe with an exact path when that is enough. Use `*` when you need a wildcard match.
 
-**Don't.** JsonPath, or a server that must implement JsonPath before simple subscriptions work.
+**Don't.** Treat `*` as mandatory. JsonPath, or a server that must implement JsonPath before simple subscriptions work.
 
 ## [Source metadata is grouped by transport](./decisions.md#source-metadata-is-grouped-by-transport)
 

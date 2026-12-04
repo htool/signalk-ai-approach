@@ -2,7 +2,7 @@
 
 This is a **standalone public repo** (docs only). It is not a plugin and not a fork of `signalk-server`. Point a plugin’s `AGENTS.md` here; do not copy these pages into every plugin tree.
 
-**If you are an agent:** first ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). This README explains the idea for people. Follow the [ways of working](docs/ways-of-working.md). Then [engineering principles](docs/principles.md), [rules](docs/rules.md), then the plugin’s own `AGENTS.md`. The read order is the diagram in [Workflow](docs/workflow.md). Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+**If you are an agent:** first ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). This README explains the idea for people. Follow the read order in [Workflow](docs/workflow.md): [strategy](docs/strategy.md), [ways of working](docs/ways-of-working.md), [engineering principles](docs/principles.md), [rules](docs/rules.md), then the plugin’s own `AGENTS.md`. Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
 
 ## The problem
 
@@ -16,36 +16,34 @@ On the plugin side there is no pull request into the core. A plugin lives in its
 
 ## The approach
 
-This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea. Direction is in the [strategy](docs/strategy.md). Clear instructions for developers and AI agents are in the [ways of working](docs/ways-of-working.md).
+This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea.
 
-This repository is Goal 4 work: a developer community that builds in the same direction.
+- **Direction** (for humans): [strategy](docs/strategy.md) — five goals, what we stand for, contribution questions.
+- **Practice** (for people and agents): [ways of working](docs/ways-of-working.md) — normal change, where to raise a question, plugin scope change, core deviation.
+- **This repository** is [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction) work: clear instructions so developers and AI agents build in the same direction.
 
 ### Core
 
-On the server core, a change arrives as a pull request. We want a few answers to be part of that pull request when it is pushed: why the change is needed, which [strategic goals](docs/strategy.md) it helps, and how far it stays inside the current scope. The agent knows those answers belong there, and helps write them. The pull request also gets a GitHub label for each goal it helps, so maintainers can filter. When the pull request lands, the information is already in it.
-
-The work starts from what is wanted, and why. From there the agent guides the developer. Read the docs in this approach first. If the change conflicts with the existing data model, well-known paths, or a v2 API, the agent says so before the work is done. If the docs still leave the question open, raise it in the Discord channel that ambassadors monitor.
+On the server core, a change arrives as a pull request. We want why it is needed, which strategic goals it helps, and how far it stays in scope to be part of that pull request, with matching `goal:*` labels so maintainers can filter. Details: [ways of working](docs/ways-of-working.md#a-normal-change).
 
 ### Plugins
 
-A plugin lives in its own repository. There is no pull request into the core. We want the same answers to be part of the change when it is pushed: why it is needed, which strategic goals it helps, and how far it stays inside scope. Where a plugin already does the job, we want that one reviewed and improved, so the set stays smaller, working, and maintained.
-
-The work starts from what is wanted, and why. If the change conflicts with the existing data model, well-known paths, or a v2 API, the agent says so before the work is done. If the docs still leave the question open, raise it in the Discord channel that ambassadors monitor.
+A plugin lives in its own repository. There is no pull request into the core. We want the same answers when the change is pushed. Where a plugin already does the job, review or improve that one. Scope creep and overlap: [plugin scope change](docs/ways-of-working.md#plugin-scope-change).
 
 ## Contents
 
 1. [Strategy](docs/strategy.md) — where Signal K is going; five goals; what we stand for
-2. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
-3. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
-4. [Retrieve, don’t dump](docs/retrieve.md) — six layers for the repo in front of you
-5. [Plugin kit](docs/plugin-kit.md) — `AGENTS.md`, ADRs, features, gaps, skills
-6. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
-7. [CI](docs/ci.md) — GitHub Actions on every PR
-8. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
-9. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
-10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
-11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
-12. [Ways of working](docs/ways-of-working.md) — practice for a normal change, scope, and deviation
+2. [Ways of working](docs/ways-of-working.md) — practice for a normal change, plugin scope change, and core deviation
+3. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
+4. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
+5. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
+6. [Retrieve, don’t dump](docs/retrieve.md) — six layers for the repo in front of you
+7. [Plugin kit](docs/plugin-kit.md) — `AGENTS.md`, ADRs, features, gaps, skills
+8. [CI](docs/ci.md) — GitHub Actions on every PR
+9. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
+10. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
+11. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
+12. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
 
 ## Quick start for a plugin
 
@@ -74,7 +72,7 @@ That makes the choice easier for a person who is not a developer. An agent looki
 
 Supports [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction).
 
-Talk to the core maintainers about adopting this approach for the server core, so they start using it. Anyone working on the core, or opening a pull request against it, then picks it up.
+Open the adoption discussion on the owning core repo (GitHub issue on `signalk-server`, or the Discord channel in [Where to raise a question](docs/ways-of-working.md#where-to-raise-a-question) once filled in). Anyone working on the core, or opening a pull request against it, then picks the approach up.
 
 For plugins, start smaller. Open pull requests for a small set of plugins whose owners want to try this together, and test the whole approach from start to finish.
 

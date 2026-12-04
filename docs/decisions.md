@@ -51,11 +51,11 @@ Opening an RFC is a human decision. See [Server vs plugin](./server-boundary.md)
 
 ## Accepted
 
-### Subscription paths use `*`
+### Subscription paths may use `*`
 
 Status: accepted. [Issue 269](https://github.com/SignalK/specification/issues/269) / [PR 269](https://github.com/SignalK/specification/pull/269), merged 2016-10-13. Also labeled “RFC0004”.
 
-Subscriptions match paths with `*` ([subscription protocol](https://github.com/SignalK/specification/blob/master/mdbook/src/subscription_protocol.md)). A wildcard in the middle (`propulsion/*/oilTemperature`) or at the end (`propulsion/port/*`) is the spec. JsonPath is not required.
+A subscription can use an exact path, or it can use `*` as a wildcard ([subscription protocol](https://github.com/SignalK/specification/blob/master/mdbook/src/subscription_protocol.md)). The wildcard is allowed, not required. It may sit in the middle (`propulsion/*/oilTemperature`) or at the end (`propulsion/port/*`). JsonPath is not required.
 
 ### Source metadata is grouped by transport
 

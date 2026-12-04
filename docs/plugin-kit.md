@@ -6,7 +6,7 @@ Start from [templates/AGENTS.md](../templates/AGENTS.md): copy it to the plugin 
 
 | File | Role |
 |---|---|
-| `AGENTS.md` | Index. Link [the approach](https://github.com/htool/signalk-ai-approach) ([engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md)); retrieve `main` before a task. Rules. Next slice. Copy from [templates/AGENTS.md](../templates/AGENTS.md). |
+| `AGENTS.md` | Index. Link [the approach](https://github.com/htool/signalk-ai-approach); retrieve `main` before a task. Follow the [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md) read order. Copy from [templates/AGENTS.md](../templates/AGENTS.md). |
 | `README.md` | Human + agent scope card: job, in, out, not |
 | `docs/architecture.md` | Current behaviour (update when code lands) |
 | `docs/adr/00N-….md` | One decision per file, for this plugin. Status: accepted → implemented. Shared do/don’t lines are [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md), citing [decisions](https://github.com/htool/signalk-ai-approach/blob/main/docs/decisions.md). Open items stay in [rfcs](https://github.com/htool/signalk-ai-approach/blob/main/docs/rfcs.md). Do not copy them here. |

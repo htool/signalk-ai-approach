@@ -37,20 +37,29 @@ Later. Not a prerequisite for rolling out the AI approach. Part of the larger qu
 - [ ] Write the ways of working so an agent and a human can follow the same page. [Hans]
 - [ ] Every plugin README states what the plugin does and what it does not do. That is a written contract. [Hans]
 
-### Deviation process
+### Deviation process (core only)
 
-- [ ] A deviation is a public, trackable GitHub issue. It is not a private chat. [Hans]
-- [ ] The proposer fills the template before review: what the change is, who it is for, how large that audience is, and whether it helps the strategy or deviates from it. [Hans]
+- [ ] Core deviation is a public GitHub issue on the owning core repo. It is not a private chat. [Hans]
+- [ ] The proposer fills the template before review: what, who it is for, audience size, why core rather than a plugin, and which goals it helps or why it deviates. [Hans]
 - [ ] Discord is only the asynchronous ping to that issue. [Hans]
 - [ ] The maintainer reviews the filled template. The review is not an interrogation. []
 
+### Plugin scope change
+
+- [ ] Scope creep or overlap: verify intent with the human. If not intended, keep the README contract. [Hans]
+- [ ] If intended: prefer improving the existing overlapping plugin when that fits; otherwise update this plugin’s README in the same change. [Hans]
+
 ### Ownership map
 
-- [ ] The plugin creator, the GitHub owner, is the de facto owner of that plugin. []
-- [ ] Record that Teppo heads the focused core: connection management, data model management, APIs, plugin and webapp management, authentication and access. [Teppo]
-- [ ] Record that Kees owns NMEA 2000 and CANboat. [Kees]
-- [ ] Name an owner for each other subsystem. []
-- [ ] Align the GitHub configuration (CODEOWNERS and related settings) with that map. []
+Record ownership as repos and CODEOWNERS, not people’s names in the docs. Contact surface is GitHub issues / Discord channels marked `[VERIFY — fill in]`.
+
+- [ ] Plugin ownership: the publishing GitHub repo (owner / CODEOWNERS). []
+- [ ] Focused core: confirm `SignalK/signalk-server` issues + CODEOWNERS / maintainer team link. **`[VERIFY — fill in]`** []
+- [ ] NMEA 2000 / CANboat: confirm owning repos + CODEOWNERS. **`[VERIFY — fill in]`** []
+- [ ] Each other subsystem: repo + CODEOWNERS or issue tracker. **`[VERIFY — fill in]`** []
+- [ ] Align GitHub CODEOWNERS with that map once filled. []
+- [ ] Fill Discord channel for direction / contributor questions in [ways of working](./ways-of-working.md#where-to-raise-a-question). **`[VERIFY — fill in]`** []
+- [ ] Fill Discord channel for RFC announce in [server vs plugin](./server-boundary.md). **`[VERIFY — fill in]`** []
 
 ### Doc map
 
@@ -89,7 +98,7 @@ Category not settled. It may be ways of working, or it may be strategy.
 
 - [ ] Record the v2 APIs missing from `docs/decisions.md`: Course, Resources, Autopilot, Weather, History, Radar. Either as decisions, or as links to the existing v2 discussion. [Hans]
 - [x] Record that API v1 stays; there are no plans to deprecate it. Plain v1 deltas carry instrument data. [Hans]
-- [ ] Confirm path ownership practice for v2 operations matches the strategy (use the v2 API; do not write those paths directly). [Teppo]
+- [ ] Confirm path ownership practice for v2 operations matches the strategy (use the v2 API; do not write those paths directly). Raise on `SignalK/signalk-server` or specification as needed. []
 
 ## App Store
 

@@ -2,7 +2,7 @@
 
 This page is the plugin side of the boundary. A core change is already in the server repo.
 
-The [strategy](./strategy.md#the-core-and-the-plugins) states what the core is for: connection management, data model management, APIs, plugin and webapp management, and authentication and access. The core is a focused contract, not a feature list. New functionality starts in a plugin. Things earn their way into the core by use. API v1 stays; there are no plans to deprecate it. Plain v1 deltas carry instrument data. v2 APIs cover operations with clear path ownership. If a plugin performs an operation that a v2 API covers, use the API instead of writing those paths directly.
+What the core is for, and the v1 / v2 split, are defined in the [strategy](./strategy.md#the-core-and-the-plugins) (including [v1 and v2](./strategy.md#v1-and-v2)). New functionality starts in a plugin. Things earn their way into the core by use.
 
 Do not load `signalk-server` source “for orientation.” If a **client contract is undefined** (no path, no plugin API, no documented behaviour), do not invent a private workaround and treat it as the design. Wrapping that hole in a plugin facade is [hiding friction](./principles.md).
 
@@ -48,17 +48,11 @@ RFC: <one-line title>
 <one sentence: who else should care and why>
 ```
 
-**Where to post:** [Signal K Discord](https://discord.gg/uuZrwz4dCS). Not `#help` (that is support; the invite lands there). Use the development discussion channel. Server docs link [this channel](https://discord.com/channels/1170433917761892493/1170433918592368684) as community chat. Tell the human that place by name; they post.
+**Where to post:** [Signal K Discord](https://discord.gg/uuZrwz4dCS). Not `#help` (that is support; the invite lands there). Channel for RFC announce: **`[VERIFY — fill in: channel name and link]`**. A previous candidate was [this community-chat link](https://discord.com/channels/1170433917761892493/1170433918592368684) — do not treat it as confirmed. Tell the human the verified channel once filled; they post. Until then, the GitHub issue is enough.
 
-**GitHub notify** — @mention a few people who already own the overlap, using their **GitHub** usernames (repo owner, CODEOWNERS, or named maintainers of the two or three plugins / the server module). Not a `git shortlog` of `signalk-server`. Not invented handles.
+**GitHub notify** — prefer the RFC issue itself so watchers and CODEOWNERS are notified. Only @mention **GitHub** usernames that appear in CODEOWNERS or in the owning repo’s documented maintainers for the two or three overlapping plugins / the server module. Not a `git shortlog` of `signalk-server`. Not invented handles. Not people’s first names from chat. If CODEOWNERS is missing, **`[VERIFY — fill in]`** and skip the ping rather than guessing.
 
-Put the @mentions in the RFC body, or as a **first comment** whose only job is the ping (better on a long RFC so they get notified without wading through the design):
-
-```
-Flagging for eyes: @alice (resources API), @bob (signalk-logbook).
-```
-
-Same cap as [retrieve overlap](#how-to-retrieve-overlap-narrowly): a handful of named people, then stop.
+Put verified @mentions in the RFC body, or as a **first comment** whose only job is the ping (better on a long RFC so they get notified without wading through the design). Cap: a handful from CODEOWNERS, then stop.
 
 ## Meanwhile
 

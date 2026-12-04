@@ -1,6 +1,6 @@
 # Retrieve, don’t dump
 
-Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals. When the task is the server core, that repo is the unit of work. Load the part the change needs. The server is being reduced to its bare minimum, and a plugin can be large.
+Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals. When the task is the server core, that repo is the unit of work. Load the part the change needs. The core is a focused contract ([strategy](./strategy.md#the-core-and-the-plugins)); a plugin can be large.
 
 **First:** retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`** (clone, `git pull`, or read on GitHub). A link in `AGENTS.md` is not a fetch. Do not use a previous chat’s copy.
 
@@ -19,4 +19,4 @@ If the agent cannot implement a slice from those files, **fix the docs** — do 
 
 If the slice needs a **server** behaviour that is not a documented path or `app.*` method, follow [Server vs plugin](./server-boundary.md). Ask the human; do not dump `signalk-server`. Do not crawl the plugin registry by keyword.
 
-v1 Signal K is the data model for instrument data. Plugins write deltas (`app.handleMessage`). API v1 stays; there are no plans to deprecate it. If a plugin performs an operation that a v2 API covers, use that API instead of writing those paths directly. Plugins do not emit NMEA unless they are a converter (e.g. `signalk-to-nmea2000`) or they emulate a bus address (`simpleCan`). HEX PGN is last resort when fields are unknown.
+Instrument data uses v1 deltas (`app.handleMessage`). For v1 vs v2 operations, follow the [strategy](./strategy.md#v1-and-v2). Plugins do not emit NMEA unless they are a converter (e.g. `signalk-to-nmea2000`) or they emulate a bus address (`simpleCan`). HEX PGN is last resort when fields are unknown.

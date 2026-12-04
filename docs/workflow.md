@@ -1,6 +1,6 @@
 # Workflow
 
-For AI-assisted development, follow the [ways of working](ways-of-working.md). Direction is in the [strategy](strategy.md). Start from what the human wants, and why. Answer from the docs first. If the change conflicts with the existing data model, well-known paths, or a v2 API, say so before doing the work. If the docs still leave the question open, raise it in the Discord channel that ambassadors monitor. When the change is pushed, the submission answers why it is needed, which strategic goals it helps, and how far it stays inside scope. Help write those answers, and apply the matching `goal:*` GitHub labels so the pull request is easy to filter. On the server core, that submission is a pull request. A plugin lives in its own repository, and there is no pull request into the core. The steps below are the in-scope path.
+Practice is in the [ways of working](ways-of-working.md). Direction is in the [strategy](strategy.md). This page is the read order and the in-scope path after that practice.
 
 ## How the documents are read
 
@@ -8,13 +8,13 @@ For AI-assisted development, follow the [ways of working](ways-of-working.md). D
 this repo                              the repo (core or plugin)
 ---------                              -----------------------
 
-README
+README                                 idea for people
   |
   v
 strategy.md                            direction (humans)
   |
   v
-ways-of-working.md                     practice + goal labels
+ways-of-working.md                     practice
   |
   v
 principles.md                          shape of the code

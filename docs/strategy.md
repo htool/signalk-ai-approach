@@ -113,6 +113,8 @@ Day-to-day changes follow the normal open-source flow: issue, pull request, revi
 
 Maintainer time is limited, so we share the load. Ambassadors are experienced community members who help others find their way: they answer questions, point developers to existing work and the right place for a change, and help keep contributions in line with this strategy. An ambassador can also take the lead on one part of the roadmap.
 
+How to reach them without using personal names is in [Where to raise a question](./ways-of-working.md#where-to-raise-a-question).
+
 ### The core and the plugins
 
 The server's core responsibilities are:
@@ -230,7 +232,7 @@ Strategy is as much about what we say no to. When in doubt, we favour:
 Before you or your AI assistant write code, ask:
 
 1. **Does this already exist?** Search the documentation, App Store, GitHub and the forums; consult an AI (Signal K is pretty well known to them). If something does most of what you need, improve it.
-2. **Where does it belong?** Join the discussion and ask, for example in a Discord channel that ambassadors monitor, if the answer is not obvious from the docs. Start with a plugin when in doubt. Use existing services and patterns.
+2. **Where does it belong?** If the answer is not obvious from the docs, follow [Where to raise a question](./ways-of-working.md#where-to-raise-a-question). Start with a plugin when in doubt. Use existing services and patterns.
 3. **Does it use the shared vocabulary?** Use well-known paths and SI units, with proper metadata. Use v2 APIs for operations like course, resources and autopilot rather than outputting their paths directly.
 4. **Does a new path generalise?** If you need a path that doesn't exist, propose one that fits the existing model and would also serve the next boat and the next device. For larger additions, open an RFC issue or PR.
 5. **Is it safe?** Request only the access you need, handle missing and stale data (null means missing), and never expose the boat to the network without the boater's explicit choice.

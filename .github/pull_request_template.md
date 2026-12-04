@@ -1,4 +1,4 @@
-For AI-assisted development, including AI-generated code, answer the questions below.
+For AI-assisted development, including AI-generated code, answer the questions below. Goal names are defined in the [strategy](../docs/strategy.md#how-well-get-there-five-strategic-goals). Practice is in the [ways of working](../docs/ways-of-working.md#a-normal-change).
 
 Apply a GitHub label for each strategic goal this helps (filterable on the repo):
 
@@ -16,7 +16,9 @@ Apply a GitHub label for each strategic goal this helps (filterable on the repo)
 
 How far does this stay inside the current scope? Say if it conflicts with the existing data model, well-known paths, or a v2 API.
 
-If it leaves the current scope, this pull request is not the place to start that conversation. That is raised before the work is done.
+**Core:** If this ventures into core territory beyond the current contract, this pull request is not the place to start that conversation. Use the deviation process first (a GitHub issue on the owning core repo).
+
+**Plugin:** If this widens the plugin’s README scope or overlaps another plugin, confirm that is the intent. If it is, update the README scope in this change and say what was checked.
 
 ## Strategy
 
