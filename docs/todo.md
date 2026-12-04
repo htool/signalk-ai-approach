@@ -1,8 +1,8 @@
-# Remaining interview work
+# Remaining work
 
-Purpose: checklist of interview and rollout work that is not finished yet.
+Purpose: checklist of unfinished work for this approach, plus proposals that are not committed work yet.
 
-**In scope:** Open checkboxes, who is expected to do each item, and pointers to the page that should receive the outcome when it is done.
+**In scope:** Open checkboxes, who is expected to do each item, pointers to the page that should receive the outcome when it is done, and tracked proposals.
 
 Nothing here is decided until the box is checked and the outcome is written in the page that owns it. The name in brackets is who has to do the item. Empty brackets mean that owner is not settled.
 
@@ -123,3 +123,29 @@ Plan only. Not work to start now. A way to push plugin authors toward adopting t
 - [ ] Track coverage per plugin, so a covered plugin is not checked again on later versions. []
 - [ ] Add a plugin to that list when told "now also do it for this plugin." [Hans]
 - [ ] Expand to all plugins only once the process is proven and everyone is happy. []
+
+## Proposals
+
+Outside the initial plan. These are proposals to track, not committed work.
+
+### Plugin alignment tracking
+
+Supports [Goal 2](./strategy.md#goal-2--earn-trust) (visible quality) and [Goal 3](./strategy.md#goal-3--signal-k-for-every-kind-of-boater) (discovery).
+
+A plugin reports the server version it is compatible with and tested against. That number is updated at each release, so the catalog records a point in time when the plugin worked with that server.
+
+The same report says the plugin stays inside the scope boundaries the server core set at that version. It does not keep a duplicate of a resource or data set the core already provides, such as a sail inventory or polar files.
+
+When the core changes — a resource moves from a plugin into the core, an API version bumps, a new resource is added — the next report either confirms alignment or flags the drift. The catalog then shows freshness and fitness.
+
+That makes the choice easier for a person who is not a developer. An agent looking at overlapping plugins can see which one is the most recent and the most aligned, and extend that one instead of building another.
+
+### Rollout sequence
+
+Supports [Goal 4](./strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction).
+
+Open the adoption discussion on the owning core repo (GitHub issue on `signalk-server`, or the Discord channel in [Where to raise a question](./ways-of-working.md#where-to-raise-a-question) once filled in). Anyone working on the core, or opening a pull request against it, then picks the approach up.
+
+For plugins, start smaller. Open pull requests for a small set of plugins whose owners want to try this together, and test the whole approach from start to finish.
+
+Only after that, ask other plugins to add the `AGENTS.md` that points at this documentation and starts the same path.

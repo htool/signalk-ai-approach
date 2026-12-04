@@ -52,32 +52,6 @@ A plugin lives in its own repository. There is no pull request into the core. We
 3. Add `.github/workflows/signalk-ci.yml` that calls Signal K’s reusable plugin CI (see [CI](docs/ci.md)). Floor: `npm test` on `pull_request`.
 4. Open PRs against **upstream** (`sbender9/…`, `SignalK/…`), not only your fork. Sync the fork from parent **before** you treat your commits as the delta.
 
-## Proposals
-
-Outside the initial plan. These are proposals to track, not committed work.
-
-### Plugin alignment tracking
-
-Supports [Goal 2](docs/strategy.md#goal-2--earn-trust) (visible quality) and [Goal 3](docs/strategy.md#goal-3--signal-k-for-every-kind-of-boater) (discovery).
-
-A plugin reports the server version it is compatible with and tested against. That number is updated at each release, so the catalog records a point in time when the plugin worked with that server.
-
-The same report says the plugin stays inside the scope boundaries the server core set at that version. It does not keep a duplicate of a resource or data set the core already provides, such as a sail inventory or polar files.
-
-When the core changes — a resource moves from a plugin into the core, an API version bumps, a new resource is added — the next report either confirms alignment or flags the drift. The catalog then shows freshness and fitness.
-
-That makes the choice easier for a person who is not a developer. An agent looking at overlapping plugins can see which one is the most recent and the most aligned, and extend that one instead of building another.
-
-### Rollout sequence
-
-Supports [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction).
-
-Open the adoption discussion on the owning core repo (GitHub issue on `signalk-server`, or the Discord channel in [Where to raise a question](docs/ways-of-working.md#where-to-raise-a-question) once filled in). Anyone working on the core, or opening a pull request against it, then picks the approach up.
-
-For plugins, start smaller. Open pull requests for a small set of plugins whose owners want to try this together, and test the whole approach from start to finish.
-
-Only after that, ask other plugins to add the `AGENTS.md` that points at this documentation and starts the same path.
-
 ## Licence
 
 Apache-2.0, same family as much of Signal K.
