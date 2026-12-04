@@ -1,5 +1,9 @@
 # Pull requests
 
+Purpose: hygiene for opening and following up on a pull request against Signal K upstream.
+
+**In scope:** Branch and PR shape; where to open (parent, not only the fork); after-open checks (CI green, read review comments); using the approach PR template and `goal:*` labels when the repo adopts them.
+
 Follow [Signal K server contributing](https://github.com/SignalK/signalk-server/blob/master/CONTRIBUTING.md) even for a plugin:
 
 - Branch from latest parent `master`/`main`.

@@ -1,6 +1,8 @@
 # Engineering principles
 
-Judgment rules for work on the server core and on plugins. Strategy principles and the favour table live in the [strategy](./strategy.md). Practice for a normal change lives in the [ways of working](./ways-of-working.md). Retrieval, workflow, CI, and PRs stay on their own pages.
+Purpose: judgment rules for how to shape code on the server core and on plugins.
+
+**In scope:** Design judgment (for example: do not hide friction behind a new abstraction). Applies to core and plugins.
 
 If a slice would violate a principle, change the design or ask. Do not add a layer that makes the violation look tidy.
 

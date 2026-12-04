@@ -1,8 +1,10 @@
 # Ways of working
 
-Draft. Not final. An agent and a human should be able to follow the same page. Nothing here is decided until maintainers confirm it.
+Purpose: practice for people and AI agents working on Signal K together.
 
-Direction lives in the [strategy](./strategy.md). The human-facing problem statement is in the [README](../README.md#the-problem). This page is the practice only: how a normal change is done, how scope is captured, and what happens when work would leave that scope.
+**In scope:** Where to raise a question; a normal change; capturing scope; scope ownership; doc map; open-ends triage; strategy refresh cadence; plugin scope change; core deviation process.
+
+Draft. Not final. An agent and a human should be able to follow the same page. Nothing here is decided until maintainers confirm it.
 
 Places marked **`[VERIFY — fill in]`** are not settled. Do not invent a Discord channel, a person, or a GitHub handle to fill them. Leave the marker, and raise the gap as a docs fix.
 

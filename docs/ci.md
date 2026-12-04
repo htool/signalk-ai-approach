@@ -1,6 +1,10 @@
 # CI — tests on GitHub for every PR
 
-This matches Signal K practice. Do not treat `npm test` as a laptop-only habit.
+Purpose: how tests run on GitHub for pull requests, matching Signal K practice.
+
+**In scope:** What Signal K already runs on PRs; the workflow file to add for a plugin or core change; the floor (`npm test` visible on the PR).
+
+Do not treat `npm test` as a laptop-only habit.
 
 ## How Signal K already tests
 

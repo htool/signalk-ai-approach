@@ -1,8 +1,10 @@
 # Plugin kit
 
-This kit is for a plugin. A core repo uses the same scope and README habit.
+Purpose: which files a plugin (or core repo) keeps so the next agent can work without dumping the server.
 
-Start from [templates/AGENTS.md](../templates/AGENTS.md): copy it to the plugin root as `AGENTS.md`. Then add the rest of this kit. Keep files short. They are for the next agent, not a blog.
+**In scope:** The kit layout (`AGENTS.md`, README scope card, architecture, ADRs, features, known-gaps, skills) and how to start from [templates/AGENTS.md](../templates/AGENTS.md). A core repo uses the same scope and README habit.
+
+Keep files short. They are for the next agent, not a blog.
 
 | File | Role |
 |---|---|

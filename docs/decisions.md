@@ -1,12 +1,10 @@
 # Signal K decisions (ADRs)
 
-Settled outcomes of Signal K RFCs. One section per decision: accepted or rejected. Checked against merged pull requests and the schema or server docs, not against the issue still being open.
+Purpose: the ADR log of settled Signal K RFCs.
 
-This is the ADR log for the project. Open RFCs are not listed here; they are in [RFCs](./rfcs.md). When an RFC is accepted or rejected, add the section here and delete its row there. The GitHub issue stays the reference. Do not paste the thread.
+**In scope:** One section per accepted or rejected decision, checked against merged PRs and the schema or server docs. The GitHub issue stays the reference.
 
-This is not a plugin ADR directory. A plugin ADR is one file under that plugin’s `docs/adr/` ([plugin kit](./plugin-kit.md)).
-
-What was decided, what to do, and what not to do is in [Rules](./rules.md). Add the rule there in the same edit as a new section here.
+When an RFC is accepted or rejected, add the section here, add the rule in the same edit, and delete its row in [RFCs](./rfcs.md).
 
 ## Already in the specification
 

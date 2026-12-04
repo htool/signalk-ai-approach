@@ -1,8 +1,8 @@
 # Rules
 
-What the server core and a plugin write, and what they leave alone. Each rule states what was decided, what to do, and what not to do. The heading links to the ADR in [Decisions](./decisions.md).
+Purpose: do and don’t lines for what the server core and a plugin write, each citing a settled decision.
 
-Read this before writing a path, a delta, or a PUT. An open row in [RFCs](./rfcs.md) is not a rule.
+**In scope:** One rule per settled ADR in [Decisions](./decisions.md): what was decided, what to do, what not to do. Applies before writing a path, a delta, or a PUT.
 
 When you add a section to [Decisions](./decisions.md), add the rule here in the same edit.
 

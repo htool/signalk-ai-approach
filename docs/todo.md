@@ -1,8 +1,10 @@
 # Remaining interview work
 
-Checklist from the strategy interviews. Nothing here is decided until the box is checked and the outcome is written in the page that owns it.
+Purpose: checklist of interview and rollout work that is not finished yet.
 
-The name in brackets is who has to do the item. Empty brackets mean that owner is not settled.
+**In scope:** Open checkboxes, who is expected to do each item, and pointers to the page that should receive the outcome when it is done.
+
+Nothing here is decided until the box is checked and the outcome is written in the page that owns it. The name in brackets is who has to do the item. Empty brackets mean that owner is not settled.
 
 ## Sequencing
 

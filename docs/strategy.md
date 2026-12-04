@@ -1,10 +1,12 @@
 # Signal K: From Developer Toolkit to Every Boater's Data Platform
 
-A strategic narrative for the people who build Signal K.
+Purpose: strategic direction for the people who build Signal K.
+
+**In scope:** Mission and story; what we stand for; how we decide; the five strategic goals; choices we favour; contribution questions; the road ahead. Written for humans.
 
 Status: Draft v0.2 · November 2026. Builds on: Signal K — Mission, Vision & Strategy (draft, METS 2026 follow-up). Companion: Signal K for boaters.
 
-Working copy: [Google Doc](https://docs.google.com/document/d/1WAfQwcqM_rFgg0rZVYggE5QSKCWpRXgHA63kWelCy-g/edit). This page is the repo copy. Direction lives here. Clear instructions for developers and AI agents live in the [ways of working](./ways-of-working.md), [rules](./rules.md), and the rest of this approach.
+Working copy: [Google Doc](https://docs.google.com/document/d/1WAfQwcqM_rFgg0rZVYggE5QSKCWpRXgHA63kWelCy-g/edit). This page is the repo copy.
 
 ## How to read this
 

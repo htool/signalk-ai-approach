@@ -1,6 +1,8 @@
 # Server vs plugin
 
-This page is the plugin side of the boundary. A core change is already in the server repo.
+Purpose: what to do when a plugin hits a missing server contract or a shared API hole.
+
+**In scope:** The plugin side of the boundary; when to ask before coding a workaround; shared contracts that need an RFC; Discord/GitHub announce drafts; narrow overlap retrieval.
 
 What the core is for, and the v1 / v2 split, are defined in the [strategy](./strategy.md#the-core-and-the-plugins) (including [v1 and v2](./strategy.md#v1-and-v2)). New functionality starts in a plugin. Things earn their way into the core by use.
 

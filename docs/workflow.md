@@ -1,6 +1,8 @@
 # Workflow
 
-Practice is in the [ways of working](ways-of-working.md). Direction is in the [strategy](strategy.md). This page is the read order and the in-scope path after that practice.
+Purpose: which approach documents to read, in what order, and the in-scope path after that practice.
+
+**In scope:** The read-order diagram; ensuring the approach is current; syncing a fork; docs-then-code; tests as part of the feature; pointing at CI.
 
 ## How the documents are read
 

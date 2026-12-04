@@ -1,10 +1,10 @@
 # Open Signal K RFCs
 
-Index of RFCs that are **not** decided yet. The GitHub issue is the text. This page is a pointer list: one row, no copy of the design.
+Purpose: index of Signal K RFCs that are not decided yet.
 
-Settled outcomes live in [Decisions](./decisions.md). That file is the ADR log. When an RFC is accepted or rejected, write the outcome there, add the [rule](./rules.md), and delete the row here.
+**In scope:** One row per open RFC (link and title). How to search for them. Where to file one (repo that owns the contract).
 
-Plugin ADRs (`docs/adr/` inside a plugin) are a third thing. They record a choice inside one codebase. A contract other plugins will share is an RFC, even when the issue is filed on a plugin repo.
+The GitHub issue is the text. When an RFC is accepted or rejected, write the outcome in [Decisions](./decisions.md), add the [rule](./rules.md), and delete the row here. A contract other plugins will share is an RFC, even when the issue is filed on a plugin repo.
 
 ## How to find them
 

@@ -1,5 +1,9 @@
 # Retrieve, don’t dump
 
+Purpose: what to load into context for the repo in front of you, instead of dumping the server tree.
+
+**In scope:** Retrieving this approach from `main` first; the six plugin layers; when the unit of work is the server core, load only the part the change needs; basic v1 delta / NMEA converter notes with a pointer to strategy for v1/v2.
+
 Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals. When the task is the server core, that repo is the unit of work. Load the part the change needs. The core is a focused contract ([strategy](./strategy.md#the-core-and-the-plugins)); a plugin can be large.
 
 **First:** retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`** (clone, `git pull`, or read on GitHub). A link in `AGENTS.md` is not a fetch. Do not use a previous chat’s copy.
