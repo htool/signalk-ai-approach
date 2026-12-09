@@ -32,15 +32,22 @@ A plugin lives in its own repository. There is no pull request into the core. We
 
 ## Contents
 
+### Direction
 1. [Strategy](docs/strategy.md) — where Signal K is going; five goals; what we stand for
-2. [Ways of working](docs/ways-of-working.md) — developer/AI practice for core and plugins (not strategy maintenance)
+
+### Practice
+2. [Ways of working](docs/ways-of-working.md) — developer/AI practice for core and plugins
 3. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
 4. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
 5. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
+
+### In the repo in front of you
 6. [Plugin kit](docs/plugin-kit.md) — six layers; `AGENTS.md`, ADRs, features, gaps, skills; do not dump the server
 7. [CI](docs/ci.md) — GitHub Actions on every PR
 8. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
 9. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
+
+### Settled and open
 10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
 11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
 
