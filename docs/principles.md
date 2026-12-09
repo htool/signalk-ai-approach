@@ -14,7 +14,7 @@ If a slice would violate a principle, change the design or ask. Do not add a lay
 
 **Reuse first, specialize on purpose.** Two plugins that need the same fact should not each grow a private stack. One plugin with a different job (a converter that must emit NMEA, a device that must own a bus address) should implement that job directly — not by wrapping a messy shared path in a lookalike API. Messy is not “wrong reuse.” Wrong reuse is a different contract.
 
-**Same rule for the agent.** If the kit files cannot implement the slice, [fix the docs](./retrieve.md). Do not grow `AGENTS.md` or paste `signalk-server` `src/` to hide that the map is thin.
+**Same rule for the agent.** If the kit files cannot implement the slice, [fix the docs](./plugin-kit.md). Do not grow `AGENTS.md` or paste `signalk-server` `src/` to hide that the map is thin.
 
 | Do | Do not |
 |---|---|

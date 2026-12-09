@@ -37,13 +37,12 @@ A plugin lives in its own repository. There is no pull request into the core. We
 3. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
 4. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
 5. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
-6. [Retrieve, don’t dump](docs/retrieve.md) — six layers for the repo in front of you
-7. [Plugin kit](docs/plugin-kit.md) — `AGENTS.md`, ADRs, features, gaps, skills
-8. [CI](docs/ci.md) — GitHub Actions on every PR
-9. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
-10. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
-11. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
-12. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
+6. [Plugin kit](docs/plugin-kit.md) — six layers; `AGENTS.md`, ADRs, features, gaps, skills; do not dump the server
+7. [CI](docs/ci.md) — GitHub Actions on every PR
+8. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
+9. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
+10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
+11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
 
 ## Quick start for a plugin
 

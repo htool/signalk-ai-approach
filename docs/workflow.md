@@ -2,7 +2,7 @@
 
 Purpose: which approach documents to read, in what order, and the in-scope path after that practice.
 
-**In scope:** The read-order diagram; ensuring the approach is current; syncing a fork; docs-then-code; tests as part of the feature; pointing at CI.
+**In scope:** The read-order diagram; ensuring the approach is current without dumping the server; syncing a fork; docs-then-code; tests as part of the feature; pointing at CI.
 
 ## How the documents are read
 
@@ -47,7 +47,9 @@ shared path or API
 
 ## 1. Ensure the AI approach is current
 
-Before a task, retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Clone or `git pull`, or read it on GitHub — either is fine. Do not use a previous chat’s copy. Do not copy these pages into the plugin tree.
+Before a task, retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Clone or `git pull`, or read it on GitHub — either is fine. Do not use a previous chat’s copy. Do not copy these pages into the plugin tree. A link in `AGENTS.md` is not a fetch.
+
+Do not dump `signalk-server` “for orientation.” Load the [plugin kit](./plugin-kit.md) layers for the repo in front of you. When the unit of work is the server core, load only the part the change needs.
 
 ## 2. Sync the fork first
 
