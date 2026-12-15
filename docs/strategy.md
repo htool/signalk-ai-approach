@@ -21,6 +21,18 @@ It answers four questions:
 
 If you only read one section, read [What this means for your next contribution](#what-this-means-for-your-next-contribution).
 
+### Five goals at a glance
+
+| Goal | One line | Label |
+|---|---|---|
+| 1. Stable core, thriving edge | Focused core; capability lives in plugins | `goal:stable-core` |
+| 2. Earn trust | Security, reliability, visible plugin quality | `goal:trust` |
+| 3. Every kind of boater | Useful from the first hour, without a terminal | `goal:every-boater` |
+| 4. Developer community | Same direction for people and AI assistants | `goal:developer-community` |
+| 5. Boater community | Peers help peers; setups feed the roadmap | `goal:boater-community` |
+
+Full write-up: [How we'll get there](#how-well-get-there-five-strategic-goals).
+
 ## Where we came from
 
 Signal K exists to unlock all the data there is on a modern boat and what is needed to operate one.
@@ -245,7 +257,7 @@ The [ways of working](./ways-of-working.md) turn these questions into the practi
 
 ## The road ahead
 
-The roadmap turns the five goals into concrete work. It will change as we learn; the goals above should not change often.
+The roadmap turns the five goals into concrete work. It will change as we learn; the goals above should not change often. Track that work as evergreen parent issues and ranked subgoals — see [Goal tracking](./goal-tracking.md) (including [Setup](./goal-tracking.md#setup)).
 
 | Strategic goal | Next steps |
 |---|---|

@@ -18,12 +18,17 @@ Land these in SignalK with a real pull request, before discussing how AI should 
 ## Strategy
 
 - [ ] Keep [docs/strategy.md](./strategy.md) in step with the Google Doc working copy. [Hans]
-- [ ] Create the five `goal:*` labels on repos that adopt the PR template (`goal:stable-core`, `goal:trust`, `goal:every-boater`, `goal:developer-community`, `goal:boater-community`). []
 
-### Sub-goals
+### Goal tracking setup
 
-- [ ] Break each long-term strategy goal into short-term sub-goals. []
-- [ ] The owner of a goal creates its sub-goals and closes them. []
+Checklist and model: [goal tracking](./goal-tracking.md#setup). Nothing below is done until the matching box there is checked and the GitHub side exists.
+
+- [ ] Labels (`goal:*` + `type:goal-index`) on repos that adopt the PR template. []
+- [ ] Five evergreen parent issues (index + Success looks like + Talk here). []
+- [ ] First-wave subgoal children under each parent. []
+- [ ] Org Project with Priority + views (all subgoals by goal; parents only). []
+- [ ] Discord / communication pointers filled (no invented channels). []
+- [ ] Goal owners create and close subgoals. []
 
 ### Plugin selection
 

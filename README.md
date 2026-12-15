@@ -2,33 +2,35 @@
 
 This is a **standalone public repo** (docs only). It is not a plugin and not a fork of `signalk-server`. Point a plugin’s `AGENTS.md` here; do not copy these pages into every plugin tree.
 
-**If you are an agent:** first ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). This README explains the idea for people. Follow the read order in [Workflow](docs/workflow.md): [strategy](docs/strategy.md), [ways of working](docs/ways-of-working.md), [engineering principles](docs/principles.md), [rules](docs/rules.md), then the plugin’s own `AGENTS.md`. Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+How people and AI agents should build Signal K in the same direction: [strategy](docs/strategy.md) for where we are going, [ways of working](docs/ways-of-working.md) for how to contribute.
+
+## Start here
+
+| You are… | Start with |
+|---|---|
+| New to the idea | [Strategy](docs/strategy.md) — especially [contribution questions](docs/strategy.md#what-this-means-for-your-next-contribution) |
+| Shipping a plugin change | [Ways of working](docs/ways-of-working.md) → [plugin kit](docs/plugin-kit.md) → [Quick start](#quick-start-for-a-plugin) |
+| Opening a core PR or touching a shared API | [Ways of working](docs/ways-of-working.md) → [Server vs plugin](docs/server-boundary.md) → [Rules](docs/rules.md) / [RFCs](docs/rfcs.md) |
 
 ## The problem
 
-### Core
-
-AI-assisted development makes it very easy to build something and ship it. On the server core, that arrives as a pull request, and maintainers face a flood of low-effort PRs, aligned or not. The volume itself is the problem. Writing code is cheap; review, maintenance, coherence and trust are not. Well-meant work often solves the right problem in the wrong place. That does not help the [strategic goals](docs/strategy.md).
-
-### Plugins
-
-On the plugin side there is no pull request into the core. A plugin lives in its own repository. The same speed makes a new plugin easier than a contribution to an existing one, and the result is plugin sprawl. Anchor alarms alone have several plugins for someone at anchor. The e-ink dashboards are the same idea copied four times. Chart plotters offer half a dozen choices. Some overlap; some quietly stop being maintained. A person who is not a developer has to choose among them, with little signal of quality. That does not help the [strategic goals](docs/strategy.md).
+AI-assisted development makes shipping easy. On the **core**, that arrives as pull-request volume: low-effort PRs, aligned or not, that burn review time. On **plugins**, the same speed favours a new repo over improving an existing one — sprawl, overlap, and little quality signal for boaters. Neither helps the [strategic goals](docs/strategy.md).
 
 ## The approach
 
-This is how we want to work from here, when people and AI agents build Signal K together. It is an explanation for someone new to the idea.
-
 - **Direction** (for humans): [strategy](docs/strategy.md) — five goals, what we stand for, contribution questions.
-- **Practice** (for developers and agents on core and plugins): [ways of working](docs/ways-of-working.md) — normal change, where to raise a question, plugin scope change, core deviation.
+- **Practice** (for developers and agents): [ways of working](docs/ways-of-working.md) — normal change, where to raise a question, plugin scope change, core deviation.
 - **This repository** is [Goal 4](docs/strategy.md#goal-4--a-developer-community-that-builds-in-the-same-direction) work: clear instructions so developers and AI agents build in the same direction.
 
-### Core
+On the core, put why, goals, and scope in the pull request (`goal:*` labels). On a plugin, put the same answers in the change when you push; prefer improving a plugin that already covers the job. Details: [ways of working](docs/ways-of-working.md#a-normal-change).
 
-On the server core, a change arrives as a pull request. We want why it is needed, which strategic goals it helps, and how far it stays in scope to be part of that pull request, with matching `goal:*` labels so maintainers can filter. Details: [ways of working](docs/ways-of-working.md#a-normal-change).
+## Read in this order
 
-### Plugins
+Same order as the [workflow](docs/workflow.md) diagram:
 
-A plugin lives in its own repository. There is no pull request into the core. We want the same answers when the change is pushed. Where a plugin already does the job, review or improve that one. Scope creep and overlap: [plugin scope change](docs/ways-of-working.md#plugin-scope-change).
+1. [Strategy](docs/strategy.md) → [ways of working](docs/ways-of-working.md) → [principles](docs/principles.md) → [rules](docs/rules.md)
+2. Then the repo in front of you: its `AGENTS.md` and [plugin kit](docs/plugin-kit.md) files
+3. For a new plugin setup after that: [Quick start](#quick-start-for-a-plugin)
 
 ## Contents
 
@@ -50,13 +52,24 @@ A plugin lives in its own repository. There is no pull request into the core. We
 ### Settled and open
 10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
 11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
+12. [Goal tracking](docs/goal-tracking.md) — evergreen goal issues, subgoals, Project priority; Setup checklist
 
 ## Quick start for a plugin
+
+After the [read order](#read-in-this-order) above:
 
 1. Retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Then copy [templates/AGENTS.md](templates/AGENTS.md) into the plugin as `AGENTS.md`. Fill it for that codebase and **confirm with the human** before it is law. When setting up the rest of the [plugin kit](docs/plugin-kit.md), check other AI-oriented markdown for conflicts.
 2. Every **feature slice** includes tests in its done-when. Put testable logic in a small module (e.g. `lib/`) and run `npm test` before the code commit.
 3. Add `.github/workflows/signalk-ci.yml` that calls Signal K’s reusable plugin CI (see [CI](docs/ci.md)). Floor: `npm test` on `pull_request`.
 4. Open PRs against **upstream** (`sbender9/…`, `SignalK/…`), not only your fork. Sync the fork from parent **before** you treat your commits as the delta.
+
+## For agents
+
+Before a task, ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). Follow the read order in [Workflow](docs/workflow.md). Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+
+## Maintaining this repo
+
+[Remaining work](docs/todo.md) tracks unfinished approach docs and proposals. It is for people editing this repository, not part of contributor practice.
 
 ## Licence
 

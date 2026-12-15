@@ -6,6 +6,8 @@ Purpose: which approach documents to read, in what order, and the in-scope path 
 
 ## How the documents are read
 
+Humans: use [Start here](../README.md#start-here) on the README. Agents: follow this diagram (same order as [Read in this order](../README.md#read-in-this-order)).
+
 ```
 this repo                              the repo (core or plugin)
 ---------                              -----------------------
