@@ -2,13 +2,13 @@
 
 Purpose: which files a plugin (or core repo) keeps so the next agent can work without dumping the server.
 
-**In scope:** The kit layout; the six layers to load for the repo in front of you; how to start from [templates/AGENTS.md](../templates/AGENTS.md). A core repo uses the same scope and README habit.
+**In scope:** The kit layout; the six layers to load for the repo in front of you; how to start from [templates/AGENTS.md](../templates/AGENTS.md). A core repo uses the same scope and README habit. A webapp uses the same habit; its map is UI → APIs/paths consumed, not server internals.
 
 Keep files short. They are for the next agent, not a blog.
 
 Do not load `signalk-server` into the agent context “for orientation.” A plugin’s contract is paths, deltas, and maybe NMEA via converters — not the server’s Express internals. When the task is the server core, that repo is the unit of work: load only the part the change needs. The core is a focused contract ([strategy](./strategy.md#the-core-and-the-plugins)); a plugin can be large.
 
-Fetch [this approach](https://github.com/htool/signalk-ai-approach) from **`main`** before a task (see [workflow](./workflow.md)). A link in `AGENTS.md` is not a fetch. Read [Rules](./rules.md) before these layers.
+Fetch [this approach](https://github.com/htool/signalk-ai-approach) from **`main`** once per session; reuse in-session ([workflow freshness](./workflow.md#1-freshness-do-not-reload-the-world-every-task)). A link in `AGENTS.md` is not a fetch. Read [Rules](./rules.md) before these layers when the task writes paths or deltas. Project kit cannot override [Authority](./authority.md) layers 1–2.
 
 ## Six layers
 

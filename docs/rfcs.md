@@ -4,7 +4,7 @@ Purpose: index of Signal K RFCs that are not decided yet.
 
 **In scope:** One entry per open RFC with enough summary that an agent can tell whether the change touches that contract. How to search for them. Where to file one (repo that owns the contract).
 
-The GitHub issue is the full text. When an RFC is accepted or rejected, write the outcome in [Decisions](./decisions.md), add the [rule](./rules.md), and delete the entry here. A contract other plugins will share is an RFC, even when the issue is filed on a plugin repo.
+The GitHub issue is the full text. When an RFC is accepted or rejected, write the outcome in [Decisions](./decisions.md), add the [rule](./rules.md), and delete the entry here. A contract other plugins will share is an RFC, even when the issue is filed on a plugin repo. Open RFCs are not rules — see [Authority](./authority.md).
 
 ## How to find them
 

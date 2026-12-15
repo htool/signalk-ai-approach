@@ -2,7 +2,9 @@
 
 This repo (server core or plugin): <!-- one sentence: job, and what it does not do. -->
 
-Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach). The README explains the idea for people. **Before a task**, ensure that approach is current (`main`: clone, `git pull`, or read on GitHub). Do not use a previous chat’s copy. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined. The read order is the diagram in [workflow](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md): [strategy](https://github.com/htool/signalk-ai-approach/blob/main/docs/strategy.md), [ways of working](https://github.com/htool/signalk-ai-approach/blob/main/docs/ways-of-working.md), [engineering principles](https://github.com/htool/signalk-ai-approach/blob/main/docs/principles.md), [rules](https://github.com/htool/signalk-ai-approach/blob/main/docs/rules.md), then this file.
+Follow [Signal K AI approach](https://github.com/htool/signalk-ai-approach). The README explains the idea for people. Ensure that approach is current **once per session** (`main`: clone, `git pull`, or read on GitHub). Reuse what you already read in this session; re-check when [freshness](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md#1-freshness-do-not-reload-the-world-every-task) says so. Do not trust a previous chat’s copy with no check. Do not copy those pages into this tree. Do not load `signalk-server` `src/` unless this repo is the server, or a client contract is undefined.
+
+Load only what the task needs — [What to load for this task](https://github.com/htool/signalk-ai-approach/blob/main/docs/workflow.md#what-to-load-for-this-task). When documents disagree, [Authority](https://github.com/htool/signalk-ai-approach/blob/main/docs/authority.md). Then this file and the kit below.
 
 ## Before you create anything
 

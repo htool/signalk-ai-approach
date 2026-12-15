@@ -2,14 +2,31 @@
 
 Purpose: which approach documents to read, in what order, and the in-scope path after that practice.
 
-**In scope:** The read-order diagram; ensuring the approach is current without dumping the server; syncing a fork; docs-then-code; tests as part of the feature; pointing at CI.
+**In scope:** Task-shaped load sets; freshness within a session; the catalog diagram; ensuring the approach is current without dumping the server; syncing a fork; docs-then-code; tests as part of the feature; pointing at CI.
 
-## How the documents are read
+What beats what: [Authority](./authority.md).
 
-Humans: use [Start here](../README.md#start-here) on the README. Agents: follow this diagram (same order as [Read in this order](../README.md#read-in-this-order)).
+## What to load for this task
+
+Do not load the whole approach for every change. Start from the row that matches the task. Add a row below only when the task needs it.
+
+| Task | Load |
+|---|---|
+| Normal plugin or core slice | [Ways of working](./ways-of-working.md#a-normal-change) → [principles](./principles.md) → [rules](./rules.md) → that repo’s [plugin kit](./plugin-kit.md) / `AGENTS.md` |
+| Shared path, API, or missing server fact | Above, plus [RFCs](./rfcs.md) / [decisions](./decisions.md) and [Server vs plugin](./server-boundary.md) |
+| New plugin, overlap, or scope change | Above, plus [contribution questions](./strategy.md#what-this-means-for-your-next-contribution) and [plugin scope change](./ways-of-working.md#plugin-scope-change) |
+| Core territory beyond current contract | [Deviation process (core)](./ways-of-working.md#deviation-process-core); do not start in the PR |
+| Direction, goals, or `goal:*` labels | [Strategy](./strategy.md) cheat sheet + [contribution questions](./strategy.md#what-this-means-for-your-next-contribution) — not the full origin narrative unless the human wants it |
+| Webapp or other client UI | Same practice as a plugin slice; kit files describe UI → Signal K APIs/paths consumed. Do not dump the server. |
+
+Humans picking a role: [Start here](../README.md#start-here).
+
+## How the documents relate (catalog)
+
+Full catalog order for orientation. For a given task, prefer the table above.
 
 ```
-this repo                              the repo (core or plugin)
+this repo                              the repo (core, plugin, or webapp)
 ---------                              -----------------------
 
 README                                 idea for people
@@ -35,7 +52,7 @@ AGENTS.md
   +-- known-gaps.md
   |
   v
-plugin source
+repo source
 
 shared path or API
   |
@@ -47,9 +64,15 @@ shared path or API
       server-boundary.md                ask the human
 ```
 
-## 1. Ensure the AI approach is current
+Authority when these disagree: [Authority](./authority.md).
 
-Before a task, retrieve [this approach](https://github.com/htool/signalk-ai-approach) from **`main`**. Clone or `git pull`, or read it on GitHub — either is fine. Do not use a previous chat’s copy. Do not copy these pages into the plugin tree. A link in `AGENTS.md` is not a fetch.
+## 1. Freshness (do not reload the world every task)
+
+Ensure [this approach](https://github.com/htool/signalk-ai-approach) **`main`** is current **once per session** (clone, `git pull`, or read on GitHub). A link in `AGENTS.md` is not a fetch. Do not copy these pages into the plugin tree.
+
+**Reuse** pages already read in this session. Do not re-fetch the whole approach before every small task.
+
+**Re-check** `main` when you switch repos, before a PR that depends on rules or RFCs, if the human asks for a refresh, or if you only have a copy from a **previous** chat.
 
 Do not dump `signalk-server` “for orientation.” Load the [plugin kit](./plugin-kit.md) layers for the repo in front of you. When the unit of work is the server core, load only the part the change needs.
 

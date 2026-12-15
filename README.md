@@ -9,8 +9,10 @@ How people and AI agents should build Signal K in the same direction: [strategy]
 | You are… | Start with |
 |---|---|
 | New to the idea | [Strategy](docs/strategy.md) — especially [contribution questions](docs/strategy.md#what-this-means-for-your-next-contribution) |
-| Shipping a plugin change | [Ways of working](docs/ways-of-working.md) → [plugin kit](docs/plugin-kit.md) → [Quick start](#quick-start-for-a-plugin) |
+| Shipping a plugin or webapp change | [Ways of working](docs/ways-of-working.md) → [plugin kit](docs/plugin-kit.md) → [Quick start](#quick-start-for-a-plugin) |
 | Opening a core PR or touching a shared API | [Ways of working](docs/ways-of-working.md) → [Server vs plugin](docs/server-boundary.md) → [Rules](docs/rules.md) / [RFCs](docs/rfcs.md) |
+
+What beats what: [Authority](docs/authority.md). What to load for *this* task (not the whole catalog): [Workflow — What to load](docs/workflow.md#what-to-load-for-this-task).
 
 ## The problem
 
@@ -26,7 +28,7 @@ On the core, put why, goals, and scope in the pull request (`goal:*` labels). On
 
 ## Read in this order
 
-Same order as the [workflow](docs/workflow.md) diagram:
+Catalog order (orientation). For a given task, use the [load table](docs/workflow.md#what-to-load-for-this-task) instead of re-reading everything.
 
 1. [Strategy](docs/strategy.md) → [ways of working](docs/ways-of-working.md) → [principles](docs/principles.md) → [rules](docs/rules.md)
 2. Then the repo in front of you: its `AGENTS.md` and [plugin kit](docs/plugin-kit.md) files
@@ -39,20 +41,21 @@ Same order as the [workflow](docs/workflow.md) diagram:
 
 ### Practice
 2. [Ways of working](docs/ways-of-working.md) — developer/AI practice for core and plugins
-3. [Workflow](docs/workflow.md) — which document is read when; then sync, docs commit, code + tests
-4. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
-5. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
+3. [Workflow](docs/workflow.md) — what to load for this task; freshness; sync, docs commit, code + tests
+4. [Authority](docs/authority.md) — spec vs rules vs RFCs vs this approach vs repo kit
+5. [Engineering principles](docs/principles.md) — do not wrap friction; specialize when reuse is wrong
+6. [Rules](docs/rules.md) — what core and plugins write; each line cites an ADR
 
 ### In the repo in front of you
-6. [Plugin kit](docs/plugin-kit.md) — six layers; `AGENTS.md`, ADRs, features, gaps, skills; do not dump the server
-7. [CI](docs/ci.md) — GitHub Actions on every PR
-8. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
-9. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
+7. [Plugin kit](docs/plugin-kit.md) — six layers; `AGENTS.md`, ADRs, features, gaps, skills; do not dump the server
+8. [CI](docs/ci.md) — GitHub Actions on every PR
+9. [Pull requests](docs/prs.md) — Signal K PR hygiene; after open, confirm tests passed and read comments
+10. [Server vs plugin](docs/server-boundary.md) — ask before treating a missing server API as a plugin-only fact; shared contracts need an RFC
 
 ### Settled and open
-10. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
-11. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
-12. [Goal tracking](docs/goal-tracking.md) — evergreen goal issues, subgoals, Project priority; Setup checklist
+11. [Decisions](docs/decisions.md) — ADR log: accepted or rejected
+12. [RFCs](docs/rfcs.md) — open RFCs, one link each; move a row to Decisions and Rules when it is settled
+13. [Goal tracking](docs/goal-tracking.md) — evergreen goal issues, subgoals, Project priority; Setup checklist
 
 ## Quick start for a plugin
 
@@ -65,7 +68,7 @@ After the [read order](#read-in-this-order) above:
 
 ## For agents
 
-Before a task, ensure this approach is current — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`** (clone, `git pull`, or read on GitHub). Follow the read order in [Workflow](docs/workflow.md). Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+Ensure this approach is current **once per session** — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`**. Reuse what you already read; re-check when [Workflow — Freshness](docs/workflow.md#1-freshness-do-not-reload-the-world-every-task) says so. Load only the [task row](docs/workflow.md#what-to-load-for-this-task). Follow [Authority](docs/authority.md) when documents disagree. Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
 
 ## Maintaining this repo
 
