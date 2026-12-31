@@ -68,7 +68,7 @@ After the [read order](#read-in-this-order) above:
 
 ## For agents
 
-Ensure this approach is current **once per session** — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`**. Reuse what you already read; re-check when [Workflow — Freshness](docs/workflow.md#1-freshness-do-not-reload-the-world-every-task) says so. Load only the [task row](docs/workflow.md#what-to-load-for-this-task). Follow [Authority](docs/authority.md) when documents disagree. Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
+Ensure this approach is current **once per session** — [htool/signalk-ai-approach](https://github.com/htool/signalk-ai-approach) **`main`**. Reuse what you already read; re-check when [Workflow — Freshness](docs/workflow.md#1-freshness-do-not-reload-the-world-every-task) says so. Load only the [task row](docs/workflow.md#what-to-load-for-this-task). Follow [Authority](docs/authority.md) when documents disagree. For how to write a plugin, use the [`signalk-plugin` skill](https://github.com/sailingnaturali/claude-skills) of sailingnaturali/claude-skills; this approach covers where a change belongs. Do not load `signalk-server` source unless a client contract is actually undefined. If a needed fact looks like something the server already probes (App Store, updates), follow [Server vs plugin](docs/server-boundary.md): ask the human; meanwhile workaround and note it in known-gaps.
 
 ## Maintaining this repo
 
